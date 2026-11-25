@@ -2,13 +2,16 @@
 layout: default
 ---
 
-## Updated on 2026.11.24
+## Updated on 2026.11.25
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## Jailbreak Attacks
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-11-24**|**SALSA: Sampling Adversarial Suffixes from Learned Distributions for LLM Safety Assessment**|Shivank Rajput et.al.|[2611.33030](http://arxiv.org/abs/2611.33030)|null|
+|**2026-11-24**|**"I Do Intend to Deliver": Will LLMs Run a Marketplace Advance-Fee Scam?**|Megan Squire et.al.|[2611.32957](http://arxiv.org/abs/2611.32957)|null|
+|**2026-11-24**|**Steerable by Design: Conditional Pretraining for Robust Control of Language Models**|Henry Castillo et.al.|[2611.32199](http://arxiv.org/abs/2611.32199)|null|
 |**2026-11-22**|**Adaptation or Poisoning? Security Risks of Conversational Test-Time Learning in Large Language Models**|Honghao Feng et.al.|[2611.29532](http://arxiv.org/abs/2611.29532)|null|
 |**2026-11-22**|**From Vanishing Gradients to Recursive Self-Improvement: Evaluating the Most Influential Papers in Large Language Model Evolution (1997-2026)**|Saadh Jawwadh et.al.|[2611.29303](http://arxiv.org/abs/2611.29303)|null|
 |**2026-11-22**|**Persistent Jailbreak Backdoor Attack**|Haichuan Zhang et.al.|[2611.29217](http://arxiv.org/abs/2611.29217)|null|
@@ -1302,6 +1305,9 @@ layout: default
 |**2002-05-07**|**The power spectrum of galaxies in the 2dF 100k redshift survey**|Max Tegmark et.al.|[astro-ph/0111575](http://arxiv.org/abs/astro-ph/0111575)|null|
 |**2001-05-21**|**Reconciliation of the Surface Brightness Fluctuations and Type Ia Supernovae Distance Scales**|Edward A. Ajhar et.al.|[astro-ph/0105366](http://arxiv.org/abs/astro-ph/0105366)|null|
 |**2002-02-27**|**Is cosmology consistent?**|Xiaomin Wang et.al.|[astro-ph/0105091](http://arxiv.org/abs/astro-ph/0105091)|null|
+|**2026-11-24**|**Red-Teaming a Sovereign LLM, Its Reasoning and Its Training Stages**|Hatef Otroshi Shahreza et.al.|[2611.32710](http://arxiv.org/abs/2611.32710)|null|
+|**2026-11-24**|**SwarmLeak: Does Coordination Improve Privacy Attacks on LLM Agents?**|Asma Farajidizaji et.al.|[2611.31791](http://arxiv.org/abs/2611.31791)|null|
+|**2026-11-23**|**ContextLure: Exploiting Benign Conversation History for Indirect Prompt Injection**|Yi Han et.al.|[2611.31424](http://arxiv.org/abs/2611.31424)|null|
 |**2026-11-23**|**Sequential Selection against an Adaptive Opponent**|Zhongyuan Lyu et.al.|[2611.30006](http://arxiv.org/abs/2611.30006)|null|
 |**2026-11-23**|**Conartist: Adaptive Agentic Red-Teaming of Computer-Using Agents against Multi-Step Prompt Injection**|Jiaqi Rong et.al.|[2611.29977](http://arxiv.org/abs/2611.29977)|null|
 |**2026-11-23**|**IDSMorph: Self-Adaptive Malicious Traffic Detection through Consistency-Guided Dynamic Decision Boundaries**|Hao Fu et.al.|[2611.29964](http://arxiv.org/abs/2611.29964)|null|
@@ -2297,6 +2303,8 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-11-24**|**EmbodiSafety: Benchmarking Risk Understanding and Response in Embodied AI**|Erfei Cui et.al.|[2611.33054](http://arxiv.org/abs/2611.33054)|null|
+|**2026-11-24**|**SALSA: Sampling Adversarial Suffixes from Learned Distributions for LLM Safety Assessment**|Shivank Rajput et.al.|[2611.33030](http://arxiv.org/abs/2611.33030)|null|
 |**2026-11-22**|**Diversity in Unity, Theory in Practice: Hierarchical Multitask Benchmarks for Chinese Minority Languages**|Yijie Li et.al.|[2611.29635](http://arxiv.org/abs/2611.29635)|null|
 |**2026-11-22**|**Adaptation or Poisoning? Security Risks of Conversational Test-Time Learning in Large Language Models**|Honghao Feng et.al.|[2611.29532](http://arxiv.org/abs/2611.29532)|null|
 |**2026-11-22**|**Persistent Jailbreak Backdoor Attack**|Haichuan Zhang et.al.|[2611.29217](http://arxiv.org/abs/2611.29217)|null|
@@ -3585,6 +3593,10 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-11-24**|**Attestation is All You Need: Toward a Zero-Trust Architecture for HPC AI Agents**|Jie Li et.al.|[2611.32958](http://arxiv.org/abs/2611.32958)|null|
+|**2026-11-24**|**CAPTA: Identifying LLMs Behind AI Agents**|Kailun Yan et.al.|[2611.32686](http://arxiv.org/abs/2611.32686)|null|
+|**2026-11-24**|**LLM Agent Authorization Across Context Compaction**|Zeming Fei et.al.|[2611.32194](http://arxiv.org/abs/2611.32194)|null|
+|**2026-11-23**|**ContextLure: Exploiting Benign Conversation History for Indirect Prompt Injection**|Yi Han et.al.|[2611.31424](http://arxiv.org/abs/2611.31424)|null|
 |**2026-11-23**|**Carried-Over and Agent-Native Threats in the Supply Chain of LLM Agent Skills**|Kaixuan Li et.al.|[2611.30932](http://arxiv.org/abs/2611.30932)|null|
 |**2026-11-23**|**AgentBouncer: Defending Software Engineering Agents via Dynamic System-Call Mediation**|Pascal Joos et.al.|[2611.30621](http://arxiv.org/abs/2611.30621)|null|
 |**2026-11-23**|**Conartist: Adaptive Agentic Red-Teaming of Computer-Using Agents against Multi-Step Prompt Injection**|Jiaqi Rong et.al.|[2611.29977](http://arxiv.org/abs/2611.29977)|null|
