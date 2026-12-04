@@ -2,13 +2,16 @@
 layout: default
 ---
 
-## Updated on 2026.12.03
+## Updated on 2026.12.04
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## Jailbreak Attacks
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-03**|**Same Request, Another Script, Opposite Verdicts: LLM Safety Judges on Script-Swapped Jailbreaks**|Sarthak Senapati et.al.|[2612.05682](http://arxiv.org/abs/2612.05682)|null|
+|**2026-12-03**|**SoK: Understanding the Gap Between Jailbreak Evaluation Scores and Attack Effectiveness**|Yuanwei Wu et.al.|[2612.05583](http://arxiv.org/abs/2612.05583)|null|
+|**2026-12-03**|**Typographic Response Jailbreak: A Safety Blind Spot in Image Editing Models**|Wenzhuo Xu et.al.|[2612.05114](http://arxiv.org/abs/2612.05114)|null|
 |**2026-12-01**|**Who Is in the Image? Benchmarking Any Identity Anonymization in Multimodal Large Language Models**|Simone Caldarella et.al.|[2612.01883](http://arxiv.org/abs/2612.01883)|null|
 |**2026-12-01**|**Refusal Steering Creates Capable and Dangerous Agents**|Vincent Siu et.al.|[2612.01145](http://arxiv.org/abs/2612.01145)|null|
 |**2026-12-01**|**CulturaVerse: Culturally-Aware Multilingual Jailbreak Attacks on Large Language Models**|Saikat Mondal et.al.|[2612.01116](http://arxiv.org/abs/2612.01116)|null|
@@ -2331,6 +2334,9 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-03**|**Same Request, Another Script, Opposite Verdicts: LLM Safety Judges on Script-Swapped Jailbreaks**|Sarthak Senapati et.al.|[2612.05682](http://arxiv.org/abs/2612.05682)|null|
+|**2026-12-03**|**Can LLM Agents Program Model Safety? Exploring Autonomous Safety Control in Weight Space**|Junchi Chen et.al.|[2612.05484](http://arxiv.org/abs/2612.05484)|null|
+|**2026-12-03**|**SLAE: Sparse Locality-Aware Editing for Safety-Aligned MLLMs**|Jiaqing Li et.al.|[2612.05336](http://arxiv.org/abs/2612.05336)|null|
 |**2026-12-01**|**What Gets Lost in the Mix: Revisiting the Universal Refusal Direction under Multilingual Blending**|Junior Cedric Tonga et.al.|[2612.02865](http://arxiv.org/abs/2612.02865)|null|
 |**2026-12-01**|**CulturaVerse: Culturally-Aware Multilingual Jailbreak Attacks on Large Language Models**|Saikat Mondal et.al.|[2612.01116](http://arxiv.org/abs/2612.01116)|null|
 |**2026-12-01**|**From Dilution to Alignment: Understanding and Mitigating Long-Context Safety Degradation**|Jiyang Guan et.al.|[2612.01078](http://arxiv.org/abs/2612.01078)|null|
@@ -3632,6 +3638,11 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-03**|**HypOC: Hypothetical Output Conditioned Prompting for Ranking-Based Classification**|Benoît Ronval et.al.|[2612.05954](http://arxiv.org/abs/2612.05954)|null|
+|**2026-12-03**|**DP-Bits: Bounding the Influence of Untrusted Data on AI Agent Planners with Priced Guidance**|Nils Lukas et.al.|[2612.05556](http://arxiv.org/abs/2612.05556)|null|
+|**2026-12-03**|**Prompt Injection as a Systemic Vulnerability in LLM-Based Tools: Threat Models, Empirical Analysis, and Mitigation Strategies**|Mukesh Mani Tripathi et.al.|[2612.04847](http://arxiv.org/abs/2612.04847)|null|
+|**2026-12-02**|**Separating Injection Presence from Executor Compromise in Residual-Stream Probes of Multi-Agent LLM Pipelines**|Mariame Diabate et.al.|[2612.04649](http://arxiv.org/abs/2612.04649)|null|
+|**2026-12-02**|**Re-Grading Prompt-Injection Benchmarks by Replay: Check Defects, Grader Choice, and the Decisions Built on Them**|Jie Pan et.al.|[2612.04580](http://arxiv.org/abs/2612.04580)|null|
 |**2026-12-02**|**Multi-Signal Internal-State Online Quality Monitoring for LLM Serving**|Yibo Zhao et.al.|[2612.03021](http://arxiv.org/abs/2612.03021)|null|
 |**2026-12-01**|**AETHON: Deterministic Pre-Inference Defense for LLM Prompt Injection**|Leonardo Bruscagini de Lima et.al.|[2612.02318](http://arxiv.org/abs/2612.02318)|null|
 |**2026-12-01**|**Refusal Steering Creates Capable and Dangerous Agents**|Vincent Siu et.al.|[2612.01145](http://arxiv.org/abs/2612.01145)|null|
@@ -3653,7 +3664,7 @@ layout: default
 |**2026-11-25**|**Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems**|Vishnu Asutosh Dasu et.al.|[2611.35150](http://arxiv.org/abs/2611.35150)|null|
 |**2026-11-25**|**Latent-in-the-Middle: On the Security of Cross-Model Latent Communication in Multi-Agent Systems**|Manit Baser et.al.|[2611.34278](http://arxiv.org/abs/2611.34278)|null|
 |**2026-11-25**|**MINE: A Training-Free Defense against Indirect Prompt Injection via Mutual Information and Embedding Variance**|Truong Phan et.al.|[2611.34188](http://arxiv.org/abs/2611.34188)|null|
-|**2026-11-25**|**The Detour Is the Danger: Preserving Security During LLM Agent Recovery**|Boyang Ma et.al.|[2611.33605](http://arxiv.org/abs/2611.33605)|null|
+|**2026-12-03**|**The Detour Is the Danger: Workflow Security Downgrades in LLM Agent Recovery**|Boyang Ma et.al.|[2611.33605](http://arxiv.org/abs/2611.33605)|null|
 |**2026-11-24**|**AVERT: Anomalous Value Erasure with Response Testing against Visual Prompt Injection**|Newt Hue-Nam K. Nguyen et.al.|[2611.33532](http://arxiv.org/abs/2611.33532)|null|
 |**2026-11-24**|**Poisoning Self-Evolving Security Policies in LLM Agents**|Aymen Noor et.al.|[2611.33385](http://arxiv.org/abs/2611.33385)|null|
 |**2026-11-24**|**Attestation is All You Need: Toward a Zero-Trust Architecture for HPC AI Agents**|Jie Li et.al.|[2611.32958](http://arxiv.org/abs/2611.32958)|null|
@@ -4838,6 +4849,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-03**|**Enhanced Two-Phase Membership Inference Attacks on Large Language Models**|Ahmad Mohammadi et.al.|[2612.05728](http://arxiv.org/abs/2612.05728)|null|
 |**2026-12-01**|**Benchmarking Membership Privacy Risks in Preference-Based LLM Post-Training**|Lorenzo Rossi et.al.|[2612.02551](http://arxiv.org/abs/2612.02551)|null|
 |**2026-12-01**|**Assessing Data Leakage Risk in Fine-Tuned LLMs via Membership Inference Attacks**|Mohamed-Jalal Baim et.al.|[2612.02536](http://arxiv.org/abs/2612.02536)|null|
 |**2026-12-01**|**Copied and Perturbed: A String-Based Likelihood-Ratio Membership Inference Attack on LLM In-Context Table Synthesis**|Joshua Ward et.al.|[2612.02259](http://arxiv.org/abs/2612.02259)|null|
@@ -5773,6 +5785,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-03**|**System Prompt Extraction against Vision-Language Models**|Khanh Nguyen et.al.|[2612.05070](http://arxiv.org/abs/2612.05070)|null|
 |**2026-11-15**|**Risk-certified prompt optimization for LLM-as-a-judge guardrails**|Hussein Jawad et.al.|[2611.20156](http://arxiv.org/abs/2611.20156)|null|
 |**2026-10-26**|**Detecting and Mitigating Query-Based System Prompt Leakage Attacks**|Tushar Nayan et.al.|[2610.36295](http://arxiv.org/abs/2610.36295)|null|
 |**2026-10-20**|**Black-Box Red-Teaming of Multi-Agent Systems via Reinforcement Learning**|Yuqi Jia et.al.|[2610.28966](http://arxiv.org/abs/2610.28966)|null|
