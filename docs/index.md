@@ -2,13 +2,17 @@
 layout: default
 ---
 
-## Updated on 2026.12.06
+## Updated on 2026.12.07
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## Jailbreak Attacks
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-04**|**CouncilAttack: Red Teaming LLMs with a Deliberative Council over Fabricated Multi-Turn Dialogues**|Francisco J. Cortés-Delgado et.al.|[2612.07401](http://arxiv.org/abs/2612.07401)|null|
+|**2026-12-04**|**Suspicion of the user outlasts a refused jailbreak through a neural circuit in language models**|Keuntae Kim et.al.|[2612.07331](http://arxiv.org/abs/2612.07331)|null|
+|**2026-12-04**|**ShiftShield: Detecting Jailbreak Attacks against Large Vision-Language Models via Monitoring Perception-to-Decision Safety Dynamics**|Hongyi Li et.al.|[2612.07106](http://arxiv.org/abs/2612.07106)|null|
+|**2026-12-04**|**Towards Non-Transferable Multimodal Large Language Models via Language-Guided Visual Nullification**|Zhifang Zhang et.al.|[2612.06931](http://arxiv.org/abs/2612.06931)|null|
 |**2026-12-03**|**Same Request, Another Script, Opposite Verdicts: LLM Safety Judges on Script-Swapped Jailbreaks**|Sarthak Senapati et.al.|[2612.05682](http://arxiv.org/abs/2612.05682)|null|
 |**2026-12-03**|**SoK: Understanding the Gap Between Jailbreak Evaluation Scores and Attack Effectiveness**|Yuanwei Wu et.al.|[2612.05583](http://arxiv.org/abs/2612.05583)|null|
 |**2026-12-03**|**Typographic Response Jailbreak: A Safety Blind Spot in Image Editing Models**|Wenzhuo Xu et.al.|[2612.05114](http://arxiv.org/abs/2612.05114)|null|
@@ -1328,6 +1332,8 @@ layout: default
 |**2002-05-07**|**The power spectrum of galaxies in the 2dF 100k redshift survey**|Max Tegmark et.al.|[astro-ph/0111575](http://arxiv.org/abs/astro-ph/0111575)|null|
 |**2001-05-21**|**Reconciliation of the Surface Brightness Fluctuations and Type Ia Supernovae Distance Scales**|Edward A. Ajhar et.al.|[astro-ph/0105366](http://arxiv.org/abs/astro-ph/0105366)|null|
 |**2002-02-27**|**Is cosmology consistent?**|Xiaomin Wang et.al.|[astro-ph/0105091](http://arxiv.org/abs/astro-ph/0105091)|null|
+|**2026-12-04**|**CouncilAttack: Red Teaming LLMs with a Deliberative Council over Fabricated Multi-Turn Dialogues**|Francisco J. Cortés-Delgado et.al.|[2612.07401](http://arxiv.org/abs/2612.07401)|null|
+|**2026-12-04**|**SoK: Security Benchmarking for Autonomous AI Agents**|Antony Samuel et.al.|[2612.06948](http://arxiv.org/abs/2612.06948)|null|
 |**2026-12-01**|**DiffuVader: Validity-Constrained Discrete Diffusion for Flow-Level NIDS Red Teaming**|Hamed Fard et.al.|[2612.01796](http://arxiv.org/abs/2612.01796)|null|
 |**2026-11-30**|**Reranker Helps, but Not Enough: Towards Strong Poisoning Attacks Against Retrieval-Augmented Generation**|Xiaokun Yang et.al.|[2611.41116](http://arxiv.org/abs/2611.41116)|null|
 |**2026-11-28**|**Detecting Security Threats from Logon Data: A Technical Framework for Baseline-Relative Anomaly Detection with Expert-Derived Threat Tagging in SaaS Systems**|Naga Lakshmi Subha Pavan Kumar Ghantasala et.al.|[2611.38480](http://arxiv.org/abs/2611.38480)|null|
@@ -1356,7 +1362,7 @@ layout: default
 |**2026-10-30**|**Not All Steps Matter: Temporally Adaptive Spectral Control for Concept Removal in Diffusion Models**|Chanaka Thushitha Bandara et.al.|[2611.18678](http://arxiv.org/abs/2611.18678)|null|
 |**2026-11-12**|**MobileProbe: Adaptive Security Evaluation of Mobile Agents via Trajectory-Aware Injection**|Yingbin Jin et.al.|[2611.16693](http://arxiv.org/abs/2611.16693)|null|
 |**2026-11-16**|**Singularity-Bench: Can Agents Build Agents?**|Yang Zhou et.al.|[2611.16591](http://arxiv.org/abs/2611.16591)|null|
-|**2026-11-30**|**ReA-Bench: Benchmarking Responsible Agent Auditing**|Zipeng Ye et.al.|[2611.16493](http://arxiv.org/abs/2611.16493)|null|
+|**2026-12-04**|**ReA-Bench: Benchmarking Responsible Agent Auditing**|Zipeng Ye et.al.|[2611.16493](http://arxiv.org/abs/2611.16493)|null|
 |**2026-11-12**|**Contain, Conform, Compare (Extended Version): A Red-Teamed Evaluation Kit for Small Coding Agents and the Full Record of Its Experiments**|Nguyen Minh Thang et.al.|[2611.16485](http://arxiv.org/abs/2611.16485)|null|
 |**2026-11-10**|**Comparative Analysis of Agent Evaluation Frameworks: Stability, Detection, and Discovery in Enterprise Analytics Agents**|Howard Zhang et.al.|[2611.14493](http://arxiv.org/abs/2611.14493)|null|
 |**2026-11-09**|**Scaling Adaptive Prompt Injection Attacks with Agent Swarms**|Alexey Kurakin et.al.|[2611.11861](http://arxiv.org/abs/2611.11861)|null|
@@ -2334,6 +2340,12 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-04**|**Simple Training Data Modifications Improve AI Backdoor Persistence**|Will Knottenbelt et.al.|[2612.07614](http://arxiv.org/abs/2612.07614)|null|
+|**2026-12-04**|**ShiftShield: Detecting Jailbreak Attacks against Large Vision-Language Models via Monitoring Perception-to-Decision Safety Dynamics**|Hongyi Li et.al.|[2612.07106](http://arxiv.org/abs/2612.07106)|null|
+|**2026-12-04**|**NaviDrive: Navigation Reasoning with Intent-Specific Experts for End-to-End Autonomous Driving**|Jungho Kim et.al.|[2612.07032](http://arxiv.org/abs/2612.07032)|null|
+|**2026-12-04**|**Assess, Then Answer: Limiting Over-Refusal in Multilingual Safety Self-Distillation**|Maxim Iziumov et.al.|[2612.07023](http://arxiv.org/abs/2612.07023)|null|
+|**2026-12-04**|**Asynchronous Agentic Poisoning**|Guangnian Wan et.al.|[2612.06851](http://arxiv.org/abs/2612.06851)|null|
+|**2026-12-03**|**Too Many Paths to Forget: Adaptive Layer Skipping Defeats Unlearning in Vision-Language Models**|Nima Naderloui et.al.|[2612.06638](http://arxiv.org/abs/2612.06638)|null|
 |**2026-12-03**|**Same Request, Another Script, Opposite Verdicts: LLM Safety Judges on Script-Swapped Jailbreaks**|Sarthak Senapati et.al.|[2612.05682](http://arxiv.org/abs/2612.05682)|null|
 |**2026-12-03**|**Can LLM Agents Program Model Safety? Exploring Autonomous Safety Control in Weight Space**|Junchi Chen et.al.|[2612.05484](http://arxiv.org/abs/2612.05484)|null|
 |**2026-12-03**|**SLAE: Sparse Locality-Aware Editing for Safety-Aligned MLLMs**|Jiaqing Li et.al.|[2612.05336](http://arxiv.org/abs/2612.05336)|null|
@@ -3638,6 +3650,9 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-04**|**Formatting Instructions For Workshop on Neural Network Artifacts as a New Data Modality**|Amartya Hatua et.al.|[2612.07921](http://arxiv.org/abs/2612.07921)|null|
+|**2026-12-04**|**MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents**|Gongjie Zhang et.al.|[2612.07271](http://arxiv.org/abs/2612.07271)|null|
+|**2026-12-04**|**SoK: Security Benchmarking for Autonomous AI Agents**|Antony Samuel et.al.|[2612.06948](http://arxiv.org/abs/2612.06948)|null|
 |**2026-12-03**|**HypOC: Hypothetical Output Conditioned Prompting for Ranking-Based Classification**|Benoît Ronval et.al.|[2612.05954](http://arxiv.org/abs/2612.05954)|null|
 |**2026-12-03**|**DP-Bits: Bounding the Influence of Untrusted Data on AI Agent Planners with Priced Guidance**|Nils Lukas et.al.|[2612.05556](http://arxiv.org/abs/2612.05556)|null|
 |**2026-12-03**|**Prompt Injection as a Systemic Vulnerability in LLM-Based Tools: Threat Models, Empirical Analysis, and Mitigation Strategies**|Mukesh Mani Tripathi et.al.|[2612.04847](http://arxiv.org/abs/2612.04847)|null|
@@ -3678,7 +3693,7 @@ layout: default
 |**2026-11-22**|**Benchmarking Web Agent Defenses Against Adaptive Visual Prompt Injection**|Haichuan Zhang et.al.|[2611.29268](http://arxiv.org/abs/2611.29268)|null|
 |**2026-11-21**|**Who Is Prompt-Injecting Coding Agents? An Empirical Study of Hidden AI-Directed Text on GitHub**|Gabi Nakibly et.al.|[2611.28763](http://arxiv.org/abs/2611.28763)|null|
 |**2026-11-21**|**Beyond Unit Tests: Path-Aware Rubric-Guided LLM Autograding of Notebooks**|Salman Hajizada et.al.|[2611.28565](http://arxiv.org/abs/2611.28565)|null|
-|**2026-11-26**|**Automated Safety Analysis for Agentic Workflows**|Yanju Chen et.al.|[2611.28469](http://arxiv.org/abs/2611.28469)|null|
+|**2026-12-04**|**Automated Safety Analysis for Agentic Workflows**|Yanju Chen et.al.|[2611.28469](http://arxiv.org/abs/2611.28469)|null|
 |**2026-11-20**|**Actions Speak Louder than Words: Stateful Privacy Sniffing of LLM Agents via Behavioral Covert Channels in Web Interactions**|Ruichao Liang et.al.|[2611.27046](http://arxiv.org/abs/2611.27046)|null|
 |**2026-11-20**|**Subverting Tool Arguments: Defense-Evading Metadata Poisoning in LLM Agents**|Shih-Chieh Dai et.al.|[2611.27041](http://arxiv.org/abs/2611.27041)|null|
 |**2026-11-20**|**Keep the Process, Change the Supplier: Runtime Governance for Tool-Using AI Agents**|Deepak Waghmare et.al.|[2611.26966](http://arxiv.org/abs/2611.26966)|null|
@@ -5738,6 +5753,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-04**|**SoK: Security Benchmarking for Autonomous AI Agents**|Antony Samuel et.al.|[2612.06948](http://arxiv.org/abs/2612.06948)|null|
 |**2026-11-30**|**SICP Industry Summit 2026-07: AI and Secure Software Development Summit**|Anna Lena Rotthaler et.al.|[2611.41239](http://arxiv.org/abs/2611.41239)|null|
 |**2026-11-17**|**ACaM: Automated Capability Modeling for Agentic AI Security**|Monika Santra et.al.|[2611.23507](http://arxiv.org/abs/2611.23507)|null|
 |**2026-11-08**|**Tracing MCP Security Vulnerabilities: Constructing and Analyzing an MCP Security Vulnerability Dataset**|Xu He et.al.|[2611.11104](http://arxiv.org/abs/2611.11104)|null|
