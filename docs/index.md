@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.12.08
+## Updated on 2026.12.09
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## Jailbreak Attacks
@@ -1339,6 +1339,8 @@ layout: default
 |**2002-05-07**|**The power spectrum of galaxies in the 2dF 100k redshift survey**|Max Tegmark et.al.|[astro-ph/0111575](http://arxiv.org/abs/astro-ph/0111575)|null|
 |**2001-05-21**|**Reconciliation of the Surface Brightness Fluctuations and Type Ia Supernovae Distance Scales**|Edward A. Ajhar et.al.|[astro-ph/0105366](http://arxiv.org/abs/astro-ph/0105366)|null|
 |**2002-02-27**|**Is cosmology consistent?**|Xiaomin Wang et.al.|[astro-ph/0105091](http://arxiv.org/abs/astro-ph/0105091)|null|
+|**2026-12-08**|**Agentic AI Red Teaming Framework in the Military Domain**|Clara Maathuis et.al.|[2612.13035](http://arxiv.org/abs/2612.13035)|null|
+|**2026-12-08**|**Robustness in Foundation Models**|Ghassan AlRegib et.al.|[2612.12299](http://arxiv.org/abs/2612.12299)|null|
 |**2026-12-07**|**Unguided Automatic Jailbreaking**|Amos Groß et.al.|[2612.11264](http://arxiv.org/abs/2612.11264)|null|
 |**2026-12-07**|**Scaling Long-Horizon Cyber Red-Teaming Capabilities for Frontier LLMs**|Sheng Guo et.al.|[2612.11046](http://arxiv.org/abs/2612.11046)|null|
 |**2026-12-07**|**firru: A Continuous Pipeline for Making Firewall Policy Meet Practice**|Pekka Pietikäinen et.al.|[2612.10437](http://arxiv.org/abs/2612.10437)|null|
@@ -2352,6 +2354,9 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-08**|**Safety Alignment for Reasoning Models via Segment-aware Reinforcement Learning with On-Policy Self-Reflective Distillation**|Yichen Sun et.al.|[2612.12990](http://arxiv.org/abs/2612.12990)|null|
+|**2026-12-07**|**From Chatbots to Traffic Controllers: The Evolution of Large Language Models in Transportation Systems Management and Operations**|Iman Reihanian et.al.|[2612.12036](http://arxiv.org/abs/2612.12036)|null|
+|**2026-12-04**|**Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails**|Tim Frey et.al.|[2612.11826](http://arxiv.org/abs/2612.11826)|null|
 |**2026-12-07**|**Culture-Dependent Refusal Disparities in Large Vision-Language Models**|Phillip Howard et.al.|[2612.11496](http://arxiv.org/abs/2612.11496)|null|
 |**2026-12-07**|**Cross-model Refusal Transfer**|Anthony Nguyen et.al.|[2612.11053](http://arxiv.org/abs/2612.11053)|null|
 |**2026-12-07**|**HALO: Jailbreaking Embodied Agents via Hierarchical Abstraction-Level Obfuscation**|Zonghao Ying et.al.|[2612.10967](http://arxiv.org/abs/2612.10967)|null|
@@ -3667,11 +3672,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-08**|**Securing LLM-Based Resume Parsing Systems from Adversarial Document Threats**|Sai Yashwant et.al.|[2612.13226](http://arxiv.org/abs/2612.13226)|null|
+|**2026-12-08**|**LatentShield: Composable Latent Multi-Agent Systems with Decision-Boundary Monitoring**|Baicheng Chen et.al.|[2612.12681](http://arxiv.org/abs/2612.12681)|null|
+|**2026-12-08**|**Nullspan: Single-Pass Grounded Extraction, Calibrated Abstention, and Tree-Isolated 8K Typed Decisions with Zero Output Tokens**|Hemanth HM et.al.|[2612.12539](http://arxiv.org/abs/2612.12539)|null|
+|**2026-12-08**|**SRGuard: Step-by-Step Reasoning Guard Against Indirect Prompt Injection in LLM Agents**|Qiang Yu et.al.|[2612.12436](http://arxiv.org/abs/2612.12436)|null|
+|**2026-12-08**|**Layered Role Authorization for LLM-Enabled Smart-Home Assistants: Execution-Time Enforcement Against Prompt Injection**|Shazid Bin Zaman et.al.|[2612.12274](http://arxiv.org/abs/2612.12274)|null|
 |**2026-12-07**|**Obfuscation as the Next Stage of Prompt Injections**|Andrei Baroian et.al.|[2612.11588](http://arxiv.org/abs/2612.11588)|null|
 |**2026-12-07**|**Keeping Safety Monitors When the Model Changes**|Antonio-Gabriel Chacón Menke et.al.|[2612.11554](http://arxiv.org/abs/2612.11554)|null|
 |**2026-12-07**|**Careful with your Decisions: Attacking LLMs with Shared-backbone Decision Models**|Yusuf Hussein et.al.|[2612.11370](http://arxiv.org/abs/2612.11370)|null|
 |**2026-12-07**|**NXDirection: Bringing the NX-bit to the Residual Stream**|Tamás Vörös et.al.|[2612.11013](http://arxiv.org/abs/2612.11013)|null|
-|**2026-12-06**|**Eggshell: Benchmarking Automated Attacks on AI Agents with Threat Snapshots**|Mateo Rojas-Carulla et.al.|[2612.09713](http://arxiv.org/abs/2612.09713)|null|
+|**2026-12-08**|**Eggshell: Benchmarking Automated Attacks on AI Agents with Threat Snapshots**|Mateo Rojas-Carulla et.al.|[2612.09713](http://arxiv.org/abs/2612.09713)|null|
 |**2026-12-06**|**Livelock in the Agent Harness: Delegation-Induced Liveness Failure in LLM Systems**|Mohammad Hasan et.al.|[2612.09306](http://arxiv.org/abs/2612.09306)|null|
 |**2026-12-06**|**What's in a style: steering a reasoning model's response to prompt injections**|Michael Mulligan et.al.|[2612.09284](http://arxiv.org/abs/2612.09284)|null|
 |**2026-12-05**|**Sentinel: Vetting Agent Skills at the NLIP Tool Boundary**|Uday Bhardwaj et.al.|[2612.09027](http://arxiv.org/abs/2612.09027)|null|
@@ -5849,6 +5859,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-08**|**Poisoning Multimodal RAG Through Visual Content Alone: Attacks, Analysis, and Defenses**|Rujin Liang et.al.|[2612.12639](http://arxiv.org/abs/2612.12639)|null|
 |**2026-12-01**|**SPAR: Sparse-space Poisoning Attack on Retrieval-Augmented Generation Systems**|Qingyuan Zheng et.al.|[2612.00859](http://arxiv.org/abs/2612.00859)|null|
 |**2026-11-29**|**Provenance Laundering in AI-to-AI Information Circulation**|Kazumasa Omote et.al.|[2612.00061](http://arxiv.org/abs/2612.00061)|null|
 |**2026-11-28**|**GapAttack: Beyond Target Alignment in Multi-Modal Adversarial Attacks**|Maitreya Sawai et.al.|[2611.39045](http://arxiv.org/abs/2611.39045)|null|
