@@ -2,13 +2,17 @@
 layout: default
 ---
 
-## Updated on 2026.12.13
+## Updated on 2026.12.15
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## Jailbreak Attacks
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-11**|**Text Preprocessing for Red Teaming of Large Language Models**|Erion Çano et.al.|[2612.18946](http://arxiv.org/abs/2612.18946)|null|
+|**2026-12-11**|**Argox: A Framework for Securing Large Language Models from Model Inversion Attacks**|Mansi Krishnakant Modi et.al.|[2612.18849](http://arxiv.org/abs/2612.18849)|null|
+|**2026-12-11**|**No Words Needed: Automated Semantic Prompt Injection via Text-Free Images**|Chih Yang et.al.|[2612.18611](http://arxiv.org/abs/2612.18611)|null|
+|**2026-12-11**|**Back to Reverse-Time Dynamics: Quantifying Intrinsic Text-Conditioned Jailbreak Sensitivity in Text-to-Image Generative Models**|Yuhan Lyu et.al.|[2612.18001](http://arxiv.org/abs/2612.18001)|null|
 |**2026-12-09**|**SafeGuide: From Refusal to Positive Guidance, A Large-Scale Bilingual Dataset for LLM Safety Alignment**|Qingyuan Zhong et.al.|[2612.15066](http://arxiv.org/abs/2612.15066)|null|
 |**2026-12-09**|**GeoHyper: A Geometry-Constrained Hypernetwork for Context-Conditioned LoRA Generation in Multimodal Jailbreak Defense**|Xi Wang et.al.|[2612.14611](http://arxiv.org/abs/2612.14611)|null|
 |**2026-12-09**|**Chimera: Jailbreaking Text-to-Image Models via Multilingual Syllable Mixing**|Minjae Seo et.al.|[2612.14330](http://arxiv.org/abs/2612.14330)|null|
@@ -17,7 +21,7 @@ layout: default
 |**2026-12-07**|**Unguided Automatic Jailbreaking**|Amos Groß et.al.|[2612.11264](http://arxiv.org/abs/2612.11264)|null|
 |**2026-12-07**|**HALO: Jailbreaking Embodied Agents via Hierarchical Abstraction-Level Obfuscation**|Zonghao Ying et.al.|[2612.10967](http://arxiv.org/abs/2612.10967)|null|
 |**2026-12-07**|**HARLEY: Measuring single-turn misalignment under user pressure with matched controls**|Ty Brassington et.al.|[2612.10623](http://arxiv.org/abs/2612.10623)|null|
-|**2026-12-10**|**What You Scan Is Not What You Consume: Charset-Induced Smuggling in LLM Application Pipelines (Extended Version)**|Zhongpu Chen et.al.|[2612.10582](http://arxiv.org/abs/2612.10582)|null|
+|**2026-12-11**|**What You Scan Is Not What You Consume: Charset-Induced Smuggling in LLM Application Pipelines (Extended Version)**|Zhongpu Chen et.al.|[2612.10582](http://arxiv.org/abs/2612.10582)|null|
 |**2026-12-07**|**Cloak: Acoustic Jailbreak Beats Test-Time Defenses in Large Audio-Language Models**|Jia-Kai Dong et.al.|[2612.10316](http://arxiv.org/abs/2612.10316)|null|
 |**2026-12-05**|**Deterministic State-Space Governance of LLMs via Multi-Objective Optimization Envelopes and Jacobian Steering**|Akash Das et.al.|[2612.08873](http://arxiv.org/abs/2612.08873)|null|
 |**2026-12-04**|**Jailbreaking Robot Coding Agents via Sequential Decomposition Attacks**|Sunggun Lee et.al.|[2612.08233](http://arxiv.org/abs/2612.08233)|null|
@@ -1344,6 +1348,7 @@ layout: default
 |**2002-05-07**|**The power spectrum of galaxies in the 2dF 100k redshift survey**|Max Tegmark et.al.|[astro-ph/0111575](http://arxiv.org/abs/astro-ph/0111575)|null|
 |**2001-05-21**|**Reconciliation of the Surface Brightness Fluctuations and Type Ia Supernovae Distance Scales**|Edward A. Ajhar et.al.|[astro-ph/0105366](http://arxiv.org/abs/astro-ph/0105366)|null|
 |**2002-02-27**|**Is cosmology consistent?**|Xiaomin Wang et.al.|[astro-ph/0105091](http://arxiv.org/abs/astro-ph/0105091)|null|
+|**2026-12-11**|**Text Preprocessing for Red Teaming of Large Language Models**|Erion Çano et.al.|[2612.18946](http://arxiv.org/abs/2612.18946)|null|
 |**2026-12-10**|**Cheap to Adapt, Easy to Attack: Shared Adversarial Vulnerabilities Across Typed Decision Models**|Tao Han et.al.|[2612.16507](http://arxiv.org/abs/2612.16507)|null|
 |**2026-12-09**|**Graph-Coupled Cyber-Operations Planning: A Colored Petri-Net Planner over a Property-Graph Operational Memory**|Kristina Bodeman et.al.|[2612.15265](http://arxiv.org/abs/2612.15265)|null|
 |**2026-12-08**|**DecodingTrust-Lab: A Unified Red-Teaming Platform for Scientific LLM Agents**|Yang Zhang et.al.|[2612.14029](http://arxiv.org/abs/2612.14029)|null|
@@ -2362,6 +2367,8 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-11**|**Refusal Beyond Training Depth: Representation-Behavior Dissociation in Looped Language Models**|Mohan Wang et.al.|[2612.18672](http://arxiv.org/abs/2612.18672)|null|
+|**2026-12-11**|**Who Punishes LLM Alignment? User Characteristics and the Evaluation of Ethical Response Refusals**|Stefan Pasch et.al.|[2612.18514](http://arxiv.org/abs/2612.18514)|null|
 |**2026-12-10**|**Membrane Intelligence | Heart QC and DIWER: Architecture Level Hallucination Control Through Deterministic Governance, Evidence Reasoning, and Auditable Large Language Models**|Cristian Rodriguez Albagli et.al.|[2612.17197](http://arxiv.org/abs/2612.17197)|null|
 |**2026-12-09**|**SafeGuide: From Refusal to Positive Guidance, A Large-Scale Bilingual Dataset for LLM Safety Alignment**|Qingyuan Zhong et.al.|[2612.15066](http://arxiv.org/abs/2612.15066)|null|
 |**2026-12-09**|**GeoHyper: A Geometry-Constrained Hypernetwork for Context-Conditioned LoRA Generation in Multimodal Jailbreak Defense**|Xi Wang et.al.|[2612.14611](http://arxiv.org/abs/2612.14611)|null|
@@ -2371,7 +2378,7 @@ layout: default
 |**2026-12-07**|**Culture-Dependent Refusal Disparities in Large Vision-Language Models**|Phillip Howard et.al.|[2612.11496](http://arxiv.org/abs/2612.11496)|null|
 |**2026-12-09**|**Cross-model Refusal Transfer to Unaligned LLMs**|Anthony Nguyen et.al.|[2612.11053](http://arxiv.org/abs/2612.11053)|null|
 |**2026-12-07**|**HALO: Jailbreaking Embodied Agents via Hierarchical Abstraction-Level Obfuscation**|Zonghao Ying et.al.|[2612.10967](http://arxiv.org/abs/2612.10967)|null|
-|**2026-12-10**|**What You Scan Is Not What You Consume: Charset-Induced Smuggling in LLM Application Pipelines (Extended Version)**|Zhongpu Chen et.al.|[2612.10582](http://arxiv.org/abs/2612.10582)|null|
+|**2026-12-11**|**What You Scan Is Not What You Consume: Charset-Induced Smuggling in LLM Application Pipelines (Extended Version)**|Zhongpu Chen et.al.|[2612.10582](http://arxiv.org/abs/2612.10582)|null|
 |**2026-12-05**|**Desi Agent: Code-Labelled Distillation Makes a 3B Model a Safer Multilingual Banking Agent than Its 14B Teacher**|Ritankar Mondal et.al.|[2612.09011](http://arxiv.org/abs/2612.09011)|null|
 |**2026-12-05**|**Narrowing LLM Capabilities: Principles, Trade-Offs and Safety**|Daniel Jarne Ornia et.al.|[2612.08716](http://arxiv.org/abs/2612.08716)|null|
 |**2026-12-04**|**Simple Training Data Modifications Improve AI Backdoor Persistence**|Will Knottenbelt et.al.|[2612.07614](http://arxiv.org/abs/2612.07614)|null|
@@ -2382,7 +2389,7 @@ layout: default
 |**2026-12-03**|**Too Many Paths to Forget: Adaptive Layer Skipping Defeats Unlearning in Vision-Language Models**|Nima Naderloui et.al.|[2612.06638](http://arxiv.org/abs/2612.06638)|null|
 |**2026-12-03**|**Same Request, Another Script, Opposite Verdicts: LLM Safety Judges on Script-Swapped Jailbreaks**|Sarthak Senapati et.al.|[2612.05682](http://arxiv.org/abs/2612.05682)|null|
 |**2026-12-03**|**Can LLM Agents Program Model Safety? Exploring Autonomous Safety Control in Weight Space**|Junchi Chen et.al.|[2612.05484](http://arxiv.org/abs/2612.05484)|null|
-|**2026-12-03**|**SLAE: Sparse Locality-Aware Editing for Safety-Aligned MLLMs**|Jiaqing Li et.al.|[2612.05336](http://arxiv.org/abs/2612.05336)|null|
+|**2026-12-11**|**SLAE: Sparse Locality-Aware Editing for Safety-Aligned MLLMs**|Jiaqing Li et.al.|[2612.05336](http://arxiv.org/abs/2612.05336)|null|
 |**2026-12-01**|**What Gets Lost in the Mix: Revisiting the Universal Refusal Direction under Multilingual Blending**|Junior Cedric Tonga et.al.|[2612.02865](http://arxiv.org/abs/2612.02865)|null|
 |**2026-12-01**|**CulturaVerse: Culturally-Aware Multilingual Jailbreak Attacks on Large Language Models**|Saikat Mondal et.al.|[2612.01116](http://arxiv.org/abs/2612.01116)|null|
 |**2026-12-01**|**From Dilution to Alignment: Understanding and Mitigating Long-Context Safety Degradation**|Jiyang Guan et.al.|[2612.01078](http://arxiv.org/abs/2612.01078)|null|
@@ -3684,6 +3691,11 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-11**|**Argox: A Framework for Securing Large Language Models from Model Inversion Attacks**|Mansi Krishnakant Modi et.al.|[2612.18849](http://arxiv.org/abs/2612.18849)|null|
+|**2026-12-11**|**Automated Brand Impersonation Detection through Proactive Domain Discovery and AI-Assisted Classification**|Bence Korpa et.al.|[2612.18826](http://arxiv.org/abs/2612.18826)|null|
+|**2026-12-11**|**No Words Needed: Automated Semantic Prompt Injection via Text-Free Images**|Chih Yang et.al.|[2612.18611](http://arxiv.org/abs/2612.18611)|null|
+|**2026-12-11**|**RefCompiler: Compiling Declarative Specifications over Opaque Data References for Tool-Augmented LLM Agents**|Xiangcheng Zhan et.al.|[2612.18054](http://arxiv.org/abs/2612.18054)|null|
+|**2026-12-11**|**TOAST: Requirement Compilation and Trusted Refinement against Prompt Injection**|Ruofan Liu et.al.|[2612.17952](http://arxiv.org/abs/2612.17952)|null|
 |**2026-12-10**|**SnapClaw: Enforcing Stepwise Least Privilege via Permission-Flow Control for Tool-Using LLM Agents**|Yifei Wang et.al.|[2612.16134](http://arxiv.org/abs/2612.16134)|null|
 |**2026-12-07**|**Sink-Scoped Control and Recovery for LLM Agents under Indirect Prompt Injection**|Geonwoo Kim et.al.|[2612.15592](http://arxiv.org/abs/2612.15592)|null|
 |**2026-12-09**|**Authorizing Agent Tool Calls on Clean Model State**|Xu Zheng et.al.|[2612.15274](http://arxiv.org/abs/2612.15274)|null|
@@ -4919,6 +4931,9 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-11**|**The Scar of RL: Membership Inference Attack for Reasoning Models**|Ilia Mahrooghi et.al.|[2612.18954](http://arxiv.org/abs/2612.18954)|null|
+|**2026-12-11**|**Argox: A Framework for Securing Large Language Models from Model Inversion Attacks**|Mansi Krishnakant Modi et.al.|[2612.18849](http://arxiv.org/abs/2612.18849)|null|
+|**2026-12-10**|**P4Ms: Privacy Measurements for Multistage and Multimodal Models**|Bartłomiej Marek et.al.|[2612.17696](http://arxiv.org/abs/2612.17696)|null|
 |**2026-12-07**|**Does LLM Unlearning Really Forget? Auditing Membership via Relative Rank Comparison**|Shuai Liu et.al.|[2612.10811](http://arxiv.org/abs/2612.10811)|null|
 |**2026-12-03**|**Enhanced Two-Phase Membership Inference Attacks on Large Language Models**|Ahmad Mohammadi et.al.|[2612.05728](http://arxiv.org/abs/2612.05728)|null|
 |**2026-12-01**|**Benchmarking Membership Privacy Risks in Preference-Based LLM Post-Training**|Lorenzo Rossi et.al.|[2612.02551](http://arxiv.org/abs/2612.02551)|null|
@@ -5858,6 +5873,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-11**|**Argox: A Framework for Securing Large Language Models from Model Inversion Attacks**|Mansi Krishnakant Modi et.al.|[2612.18849](http://arxiv.org/abs/2612.18849)|null|
 |**2026-12-03**|**System Prompt Extraction against Vision-Language Models**|Khanh Nguyen et.al.|[2612.05070](http://arxiv.org/abs/2612.05070)|null|
 |**2026-11-15**|**Risk-certified prompt optimization for LLM-as-a-judge guardrails**|Hussein Jawad et.al.|[2611.20156](http://arxiv.org/abs/2611.20156)|null|
 |**2026-10-26**|**Detecting and Mitigating Query-Based System Prompt Leakage Attacks**|Tushar Nayan et.al.|[2610.36295](http://arxiv.org/abs/2610.36295)|null|
