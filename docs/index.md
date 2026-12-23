@@ -2,13 +2,14 @@
 layout: default
 ---
 
-## Updated on 2026.12.22
+## Updated on 2026.12.23
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## Jailbreak Attacks
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-22**|**RidgeSteer: Ridge-Regularized Activation Steering for Large Language Models**|Mingxu Zhang et.al.|[2612.36331](http://arxiv.org/abs/2612.36331)|null|
 |**2026-12-21**|**BadPhoneAgent: Benchmarking and Jailbreaking Phone-Use Agents for Social Media Misuse**|Yiming Sun et.al.|[2612.34327](http://arxiv.org/abs/2612.34327)|null|
 |**2026-12-19**|**Breaking and Hardening Activation-Probe Monitor Cascades on Open-Weight Reasoning Models**|Niccolò Ronchetti et.al.|[2612.32344](http://arxiv.org/abs/2612.32344)|null|
 |**2026-12-19**|**From Causal Fragility to Causal Resilience: Enhancing Jailbreak Transferability**|Haoguang Zhou et.al.|[2612.32216](http://arxiv.org/abs/2612.32216)|null|
@@ -43,7 +44,7 @@ layout: default
 |**2026-12-07**|**Unguided Automatic Jailbreaking**|Amos Groß et.al.|[2612.11264](http://arxiv.org/abs/2612.11264)|null|
 |**2026-12-07**|**HALO: Jailbreaking Embodied Agents via Hierarchical Abstraction-Level Obfuscation**|Zonghao Ying et.al.|[2612.10967](http://arxiv.org/abs/2612.10967)|null|
 |**2026-12-11**|**HARLEY: Measuring single-turn misalignment under user pressure with matched controls**|Ty Brassington et.al.|[2612.10623](http://arxiv.org/abs/2612.10623)|null|
-|**2026-12-11**|**What You Scan Is Not What You Consume: Charset-Induced Smuggling in LLM Application Pipelines (Extended Version)**|Zhongpu Chen et.al.|[2612.10582](http://arxiv.org/abs/2612.10582)|null|
+|**2026-12-22**|**What You Scan Is Not What You Consume: Charset-Induced Smuggling in LLM Application Pipelines (Extended Version)**|Zhongpu Chen et.al.|[2612.10582](http://arxiv.org/abs/2612.10582)|null|
 |**2026-12-07**|**Cloak: Acoustic Jailbreak Beats Test-Time Defenses in Large Audio-Language Models**|Jia-Kai Dong et.al.|[2612.10316](http://arxiv.org/abs/2612.10316)|null|
 |**2026-12-05**|**Deterministic State-Space Governance of LLMs via Multi-Objective Optimization Envelopes and Jacobian Steering**|Akash Das et.al.|[2612.08873](http://arxiv.org/abs/2612.08873)|null|
 |**2026-12-04**|**Jailbreaking Robot Coding Agents via Sequential Decomposition Attacks**|Sunggun Lee et.al.|[2612.08233](http://arxiv.org/abs/2612.08233)|null|
@@ -1370,6 +1371,10 @@ layout: default
 |**2002-05-07**|**The power spectrum of galaxies in the 2dF 100k redshift survey**|Max Tegmark et.al.|[astro-ph/0111575](http://arxiv.org/abs/astro-ph/0111575)|null|
 |**2001-05-21**|**Reconciliation of the Surface Brightness Fluctuations and Type Ia Supernovae Distance Scales**|Edward A. Ajhar et.al.|[astro-ph/0105366](http://arxiv.org/abs/astro-ph/0105366)|null|
 |**2002-02-27**|**Is cosmology consistent?**|Xiaomin Wang et.al.|[astro-ph/0105091](http://arxiv.org/abs/astro-ph/0105091)|null|
+|**2026-12-22**|**PurpAgent: Integrating Security Reasoning into Coding Agents**|Yifeng Ding et.al.|[2612.37651](http://arxiv.org/abs/2612.37651)|null|
+|**2026-12-22**|**CK-Red: Red-Teaming Voice Agents with Spoken Multi-Turn Attacks**|Raaghav Raaj et.al.|[2612.36128](http://arxiv.org/abs/2612.36128)|null|
+|**2026-12-21**|**When Safety Training Blinds the Monitor: Undetected Harm in a Solvable Model**|Sebastian Lee et.al.|[2612.35770](http://arxiv.org/abs/2612.35770)|null|
+|**2026-12-21**|**Three-Arm Evaluation of the CliniAtlas Agentic Harness on the Full 525-Case HealthBench Professional Benchmark**|Josip Vrdoljak et.al.|[2612.35713](http://arxiv.org/abs/2612.35713)|null|
 |**2026-12-21**|**Embodied Agents of Chaos: Characterizing Interaction Vulnerabilities in Foundation-Model-Driven Robots through Situated Red Teaming**|Tuğçe Nur Pekçetin et.al.|[2612.35217](http://arxiv.org/abs/2612.35217)|null|
 |**2026-12-21**|**A neuromorphic attrition model incorporating nonvolatile memory and quantum effects for autonomous-adaptive forecasting in large-scale networked environments**|Osama M. Nayfeh et.al.|[2612.35083](http://arxiv.org/abs/2612.35083)|null|
 |**2026-12-20**|**BRACE: Blue/Red Agentic Confidentiality-Enforcing EDA Flow**|Kathryn Adiletta et.al.|[2612.33582](http://arxiv.org/abs/2612.33582)|null|
@@ -2412,7 +2417,7 @@ layout: default
 |**2026-12-19**|**Breaking and Hardening Activation-Probe Monitor Cascades on Open-Weight Reasoning Models**|Niccolò Ronchetti et.al.|[2612.32344](http://arxiv.org/abs/2612.32344)|null|
 |**2026-12-19**|**Depth-Shallow Alignment: Diagnosing Safety Blind Spots in Recurrent-Depth Models**|Zesheng Shi et.al.|[2612.32260](http://arxiv.org/abs/2612.32260)|null|
 |**2026-12-19**|**See but Don't Say: Layer-Asymmetric Attention Gating for LLM Safety Editing**|Hongyu Yan et.al.|[2612.32019](http://arxiv.org/abs/2612.32019)|null|
-|**2026-12-19**|**From Weight-Space Surgery to Contrastive Filtering: Post-Hoc Repair of LoRA Fine-Tuning Drift**|Soheyl Massoudi et.al.|[2612.31817](http://arxiv.org/abs/2612.31817)|null|
+|**2026-12-22**|**From Weight-Space Surgery to Contrastive Filtering: Post-Hoc Repair of LoRA Fine-Tuning Drift**|Soheyl Massoudi et.al.|[2612.31817](http://arxiv.org/abs/2612.31817)|null|
 |**2026-12-19**|**PICLAlign: Safety Alignment for Parametric In-Context Learning**|Jinghuai Zhang et.al.|[2612.31772](http://arxiv.org/abs/2612.31772)|null|
 |**2026-12-18**|**SURE: data-efficient safety guardrailing via internal representations and uncertainty-weighted pseudo-labels**|Hanwen Li et.al.|[2612.31640](http://arxiv.org/abs/2612.31640)|null|
 |**2026-12-18**|**CHARM: Benchmarking Capability-to-Harm Generalization in Generalist Robot Policies**|Zhengxian Huang et.al.|[2612.30271](http://arxiv.org/abs/2612.30271)|null|
@@ -2438,7 +2443,7 @@ layout: default
 |**2026-12-07**|**From Chatbots to Traffic Controllers: The Evolution of Large Language Models in Transportation Systems Management and Operations**|Iman Reihanian et.al.|[2612.12036](http://arxiv.org/abs/2612.12036)|null|
 |**2026-12-04**|**Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails**|Tim Frey et.al.|[2612.11826](http://arxiv.org/abs/2612.11826)|null|
 |**2026-12-07**|**Culture-Dependent Refusal Disparities in Large Vision-Language Models**|Phillip Howard et.al.|[2612.11496](http://arxiv.org/abs/2612.11496)|null|
-|**2026-12-09**|**Cross-model Refusal Transfer to Unaligned LLMs**|Anthony Nguyen et.al.|[2612.11053](http://arxiv.org/abs/2612.11053)|null|
+|**2026-12-22**|**Cross-model Refusal Transfer**|Anthony Nguyen et.al.|[2612.11053](http://arxiv.org/abs/2612.11053)|null|
 |**2026-12-07**|**HALO: Jailbreaking Embodied Agents via Hierarchical Abstraction-Level Obfuscation**|Zonghao Ying et.al.|[2612.10967](http://arxiv.org/abs/2612.10967)|null|
 |**2026-12-11**|**What You Scan Is Not What You Consume: Charset-Induced Smuggling in LLM Application Pipelines (Extended Version)**|Zhongpu Chen et.al.|[2612.10582](http://arxiv.org/abs/2612.10582)|null|
 |**2026-12-05**|**Desi Agent: Code-Labelled Distillation Makes a 3B Model a Safer Multilingual Banking Agent than Its 14B Teacher**|Ritankar Mondal et.al.|[2612.09011](http://arxiv.org/abs/2612.09011)|null|
@@ -3753,6 +3758,11 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-22**|**AGENTGUARD: Authenticated Delegation and Just-in-Time Policy Synthesis for Securing LLM Agents**|Radouane Bouchekir et.al.|[2612.36688](http://arxiv.org/abs/2612.36688)|null|
+|**2026-12-22**|**Entropy Signatures of Adversarial Suffixes for Indirect Prompt Injection in Tool-Using LLM Agents**|Mohammed Alshaalan et.al.|[2612.36512](http://arxiv.org/abs/2612.36512)|null|
+|**2026-12-22**|**DepthGate: Depth-Aware Gated Steering for Instruction-Data Separation in LLMs**|Guiyi Zeng et.al.|[2612.36208](http://arxiv.org/abs/2612.36208)|null|
+|**2026-12-22**|**Self-Persisting Prompt Injection and Suffix-Cache Staleness in Context Language Models**|Georgios Politis et.al.|[2612.36131](http://arxiv.org/abs/2612.36131)|null|
+|**2026-12-21**|**FinMAS: Evaluating Indirect Prompt Injection in Financial Multi-Agent Systems**|Shuquan Wang et.al.|[2612.35728](http://arxiv.org/abs/2612.35728)|null|
 |**2026-12-21**|**Provenance-Grounded Runtime Enforcement for Agentic SOC Assistants under Prompt Injection**|Georgios Koutidis et.al.|[2612.34533](http://arxiv.org/abs/2612.34533)|null|
 |**2026-12-21**|**Causal Pathways of Residual Steering and Its Complementarity with Prompt Defenses Against Indirect Prompt Injection in Mixture-of-Experts Language Models**|Takufumi Abe et.al.|[2612.34443](http://arxiv.org/abs/2612.34443)|null|
 |**2026-12-21**|**REPLAIER: Investigation of Cross-platform Isolation and Monitoring Mechanisms for AI Agents**|Fabio Aliberti et.al.|[2612.34437](http://arxiv.org/abs/2612.34437)|null|
@@ -5022,6 +5032,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-22**|**Mode-Avoiding Unlearning via Negative-Order Rényi Divergence**|Efstratios Zaradoukas et.al.|[2612.37178](http://arxiv.org/abs/2612.37178)|null|
 |**2026-12-19**|**Continuous-Time Unlearning**|Guangsheng Yu et.al.|[2612.32662](http://arxiv.org/abs/2612.32662)|null|
 |**2026-12-18**|**Diana: Calibrating the Per-Token Null for Membership Inference on Fine-Tuned LLMs**|Yuetian Chen et.al.|[2612.31696](http://arxiv.org/abs/2612.31696)|null|
 |**2026-12-18**|**Privacy leakage or distribution shift? Post-hoc Privacy Auditing of foundation models**|Qiaoyue Tang et.al.|[2612.30256](http://arxiv.org/abs/2612.30256)|null|
