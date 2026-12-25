@@ -2,13 +2,14 @@
 layout: default
 ---
 
-## Updated on 2026.12.24
+## Updated on 2026.12.25
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## Jailbreak Attacks
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-24**|**QSPrompt: Quotient-Spectral Soft Prompt for Jailbreak Defense in Vision-Language Models**|Ziyang Dou et.al.|[2612.40649](http://arxiv.org/abs/2612.40649)|null|
 |**2026-12-23**|**Pruning Awakens the Jailbreak: Training-Free Pruning-Activated Backdoors in Safety-Aligned Language Models**|Ziyad Fahoum et.al.|[2612.38785](http://arxiv.org/abs/2612.38785)|null|
 |**2026-12-22**|**Safety and KV Compression Do Not Couple: Harmfulness-Refusal-Guided Token Deletion against Jailbreaks**|Xue Piao et.al.|[2612.37759](http://arxiv.org/abs/2612.37759)|null|
 |**2026-12-22**|**RidgeSteer: Ridge-Regularized Activation Steering for Large Language Models**|Mingxu Zhang et.al.|[2612.36331](http://arxiv.org/abs/2612.36331)|null|
@@ -1373,6 +1374,9 @@ layout: default
 |**2002-05-07**|**The power spectrum of galaxies in the 2dF 100k redshift survey**|Max Tegmark et.al.|[astro-ph/0111575](http://arxiv.org/abs/astro-ph/0111575)|null|
 |**2001-05-21**|**Reconciliation of the Surface Brightness Fluctuations and Type Ia Supernovae Distance Scales**|Edward A. Ajhar et.al.|[astro-ph/0105366](http://arxiv.org/abs/astro-ph/0105366)|null|
 |**2002-02-27**|**Is cosmology consistent?**|Xiaomin Wang et.al.|[astro-ph/0105091](http://arxiv.org/abs/astro-ph/0105091)|null|
+|**2026-12-24**|**Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses**|Muchan Deng et.al.|[2612.41397](http://arxiv.org/abs/2612.41397)|null|
+|**2026-12-24**|**Improving Attacks on Agents with Adversarial Decision Support**|Roman Belaire et.al.|[2612.40277](http://arxiv.org/abs/2612.40277)|null|
+|**2026-12-23**|**A Policy-Driven Automated Red-Teaming Framework for Large Language Models**|Goran Piskachev et.al.|[2612.39937](http://arxiv.org/abs/2612.39937)|null|
 |**2026-12-23**|**HawthorneBench: A Multi-Agent Adversarial Benchmark for Measuring the Hawthorne Effect in LLMs**|Snehasis Mukhopadhyay et.al.|[2612.38990](http://arxiv.org/abs/2612.38990)|null|
 |**2026-12-22**|**PurpAgent: Integrating Security Reasoning into Coding Agents**|Yifeng Ding et.al.|[2612.37651](http://arxiv.org/abs/2612.37651)|null|
 |**2026-12-22**|**CK-Red: Red-Teaming Voice Agents with Spoken Multi-Turn Attacks**|Raaghav Raaj et.al.|[2612.36128](http://arxiv.org/abs/2612.36128)|null|
@@ -2412,6 +2416,10 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-24**|**Are Images Necessary for Visual Safety Alignment?**|Langqi Yang et.al.|[2612.40825](http://arxiv.org/abs/2612.40825)|null|
+|**2026-12-24**|**QSPrompt: Quotient-Spectral Soft Prompt for Jailbreak Defense in Vision-Language Models**|Ziyang Dou et.al.|[2612.40649](http://arxiv.org/abs/2612.40649)|null|
+|**2026-12-24**|**Let Agents Fix It: Autonomous Safety Repair for Fine-Tuned LLMs**|Xiangtao Meng et.al.|[2612.40244](http://arxiv.org/abs/2612.40244)|null|
+|**2026-12-23**|**A Policy-Driven Automated Red-Teaming Framework for Large Language Models**|Goran Piskachev et.al.|[2612.39937](http://arxiv.org/abs/2612.39937)|null|
 |**2026-12-23**|**Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence**| Venus Team et.al.|[2612.39625](http://arxiv.org/abs/2612.39625)|null|
 |**2026-12-23**|**Pruning Awakens the Jailbreak: Training-Free Pruning-Activated Backdoors in Safety-Aligned Language Models**|Ziyad Fahoum et.al.|[2612.38785](http://arxiv.org/abs/2612.38785)|null|
 |**2026-12-23**|**Self-Distillation for Multi-Objective Alignment**|Yisheng Zhong et.al.|[2612.38087](http://arxiv.org/abs/2612.38087)|null|
@@ -3764,6 +3772,12 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-24**|**ForeGuard: Task-Grounded Predictive Multimodal Safety for Embodied Agents**|Bohao Liao et.al.|[2612.41074](http://arxiv.org/abs/2612.41074)|null|
+|**2026-12-24**|**Security of Mobile AI Agents: Threat Models, Attack Scenarios, and Defense-in-Depth**|Li Shi et.al.|[2612.40648](http://arxiv.org/abs/2612.40648)|null|
+|**2026-12-24**|**TriageGuard: Evidence-Cited Memory Forensics and Cryptographic Malware Triage with an Injection-Resistant LLM Report**|Sagnik Basu et.al.|[2612.40402](http://arxiv.org/abs/2612.40402)|null|
+|**2026-12-24**|**Compare the Effects, Not the Run: Typed-Effect Metamorphic Testing for LLM-Agent Prompt Injection**|Wei Ma et.al.|[2612.40396](http://arxiv.org/abs/2612.40396)|null|
+|**2026-12-24**|**Improving Attacks on Agents with Adversarial Decision Support**|Roman Belaire et.al.|[2612.40277](http://arxiv.org/abs/2612.40277)|null|
+|**2026-12-23**|**Scout-and-Probe: Online Label-Free Monitor for Multi-Agent Systems**|Terry Feng et.al.|[2612.39801](http://arxiv.org/abs/2612.39801)|null|
 |**2026-12-23**|**Securing Agentic AI with OS-Level Intent-Driven Capabilities**|Miguel Lourenço et.al.|[2612.38895](http://arxiv.org/abs/2612.38895)|null|
 |**2026-12-23**|**IndicDetX: A Suite of Detection Benchmarks for Indian-Language Text Pipelines**|Sudalai Rajkumar et.al.|[2612.38423](http://arxiv.org/abs/2612.38423)|null|
 |**2026-12-22**|**Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems**|Marlena Flüh et.al.|[2612.37946](http://arxiv.org/abs/2612.37946)|null|
@@ -5041,7 +5055,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
-|**2026-12-23**|**With Secret Steps, Thou Walkest: Privacy-Aware Continual Gait Recognition with Task-Specific Modulation and Wavelet Replay**|Mattia Tamiazzo et.al.|[2612.39364](http://arxiv.org/abs/2612.39364)|null|
+|**2026-12-24**|**With Secret Steps, Thou Walkest: Privacy-Aware Continual Gait Recognition with Task-Specific Modulation and Wavelet Replay**|Mattia Tamiazzo et.al.|[2612.39364](http://arxiv.org/abs/2612.39364)|null|
 |**2026-12-22**|**Mode-Avoiding Unlearning via Negative-Order Rényi Divergence**|Efstratios Zaradoukas et.al.|[2612.37178](http://arxiv.org/abs/2612.37178)|null|
 |**2026-12-19**|**Continuous-Time Unlearning**|Guangsheng Yu et.al.|[2612.32662](http://arxiv.org/abs/2612.32662)|null|
 |**2026-12-18**|**Diana: Calibrating the Per-Token Null for Membership Inference on Fine-Tuned LLMs**|Yuetian Chen et.al.|[2612.31696](http://arxiv.org/abs/2612.31696)|null|
