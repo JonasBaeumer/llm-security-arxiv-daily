@@ -1,4 +1,4 @@
-## Updated on 2026.12.28
+## Updated on 2026.12.29
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -21,7 +21,10 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
-|**2026-12-24**|**QSPrompt: Quotient-Spectral Soft Prompt for Jailbreak Defense in Vision-Language Models**|Ziyang Dou et.al.|[2612.40649](http://arxiv.org/abs/2612.40649)|null|
+|**2026-12-28**|**Do Language Models Reassess Safety When the Task Changes?**|Jincheng Ying et.al.|[2612.44404](http://arxiv.org/abs/2612.44404)|null|
+|**2026-12-27**|**Evolutionary Red Teaming of Open-Weight Chat Models: Effects of the Judge, Query Budget, Prompt Format and Repeated Sampling**|Kamrul Hasan et.al.|[2612.44038](http://arxiv.org/abs/2612.44038)|null|
+|**2026-12-27**|**Ignore Previous Scores: Measurement Error in Prompt-Injection and Jailbreak Evaluations of LLMs**|Mahyar Mahmoudi et.al.|[2612.43355](http://arxiv.org/abs/2612.43355)|null|
+|**2026-12-28**|**QSPrompt: Quotient-Spectral Soft Prompt for Jailbreak Defense in Vision-Language Models**|Ziyang Dou et.al.|[2612.40649](http://arxiv.org/abs/2612.40649)|null|
 |**2026-12-23**|**Pruning Awakens the Jailbreak: Training-Free Pruning-Activated Backdoors in Safety-Aligned Language Models**|Ziyad Fahoum et.al.|[2612.38785](http://arxiv.org/abs/2612.38785)|null|
 |**2026-12-22**|**Safety and KV Compression Do Not Couple: Harmfulness-Refusal-Guided Token Deletion against Jailbreaks**|Xue Piao et.al.|[2612.37759](http://arxiv.org/abs/2612.37759)|null|
 |**2026-12-22**|**RidgeSteer: Ridge-Regularized Activation Steering for Large Language Models**|Mingxu Zhang et.al.|[2612.36331](http://arxiv.org/abs/2612.36331)|null|
@@ -1371,7 +1374,7 @@
 |**2025-05-16**|**CARES: Comprehensive Evaluation of Safety and Adversarial Robustness in Medical LLMs**|Sijia Chen et.al.|[2505.11413](http://arxiv.org/abs/2505.11413)|null|
 |**2025-05-16**|**LARGO: Latent Adversarial Reflection through Gradient Optimization for Jailbreaking LLMs**|Ran Li et.al.|[2505.10838](http://arxiv.org/abs/2505.10838)|null|
 
-<p align=right>(<a href=#updated-on-20261228>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261229>back to top</a>)</p>
 
 ## Red Teaming
 
@@ -1388,10 +1391,15 @@
 |**2002-05-07**|**The power spectrum of galaxies in the 2dF 100k redshift survey**|Max Tegmark et.al.|[astro-ph/0111575](http://arxiv.org/abs/astro-ph/0111575)|null|
 |**2001-05-21**|**Reconciliation of the Surface Brightness Fluctuations and Type Ia Supernovae Distance Scales**|Edward A. Ajhar et.al.|[astro-ph/0105366](http://arxiv.org/abs/astro-ph/0105366)|null|
 |**2002-02-27**|**Is cosmology consistent?**|Xiaomin Wang et.al.|[astro-ph/0105091](http://arxiv.org/abs/astro-ph/0105091)|null|
+|**2026-12-28**|**EvilBench:Benchmarking Autonomous Red-Team Agents on Real-World Business Consequences**|Xinping Lei et.al.|[2612.45258](http://arxiv.org/abs/2612.45258)|null|
+|**2026-12-28**|**Gibberish Detector: High-Accuracy Text Classification Model**|Madhur Jindal et.al.|[2612.44778](http://arxiv.org/abs/2612.44778)|null|
+|**2026-12-28**|**Polyphony: Recursive Self-Improvement for Agent Red-Teaming**|Tengyun Ma et.al.|[2612.44660](http://arxiv.org/abs/2612.44660)|null|
+|**2026-12-27**|**Evolutionary Red Teaming of Open-Weight Chat Models: Effects of the Judge, Query Budget, Prompt Format and Repeated Sampling**|Kamrul Hasan et.al.|[2612.44038](http://arxiv.org/abs/2612.44038)|null|
+|**2026-12-25**|**Divide and Conquer: Factored-Cognition Control Protocols with Untrusted Decomposition**|Yonatan Vernik et.al.|[2612.42163](http://arxiv.org/abs/2612.42163)|null|
 |**2026-12-24**|**Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses**|Muchan Deng et.al.|[2612.41397](http://arxiv.org/abs/2612.41397)|null|
 |**2026-12-24**|**Improving Attacks on Agents with Adversarial Decision Support**|Roman Belaire et.al.|[2612.40277](http://arxiv.org/abs/2612.40277)|null|
 |**2026-12-23**|**A Policy-Driven Automated Red-Teaming Framework for Large Language Models**|Goran Piskachev et.al.|[2612.39937](http://arxiv.org/abs/2612.39937)|null|
-|**2026-12-23**|**HawthorneBench: A Multi-Agent Adversarial Benchmark for Measuring the Hawthorne Effect in LLMs**|Snehasis Mukhopadhyay et.al.|[2612.38990](http://arxiv.org/abs/2612.38990)|null|
+|**2026-12-27**|**HawthorneBench: A Multi-Agent Adversarial Benchmark for Measuring the Hawthorne Effect in LLMs**|Snehasis Mukhopadhyay et.al.|[2612.38990](http://arxiv.org/abs/2612.38990)|null|
 |**2026-12-22**|**PurpAgent: Integrating Security Reasoning into Coding Agents**|Yifeng Ding et.al.|[2612.37651](http://arxiv.org/abs/2612.37651)|null|
 |**2026-12-22**|**CK-Red: Red-Teaming Voice Agents with Spoken Multi-Turn Attacks**|Raaghav Raaj et.al.|[2612.36128](http://arxiv.org/abs/2612.36128)|null|
 |**2026-12-21**|**When Safety Training Blinds the Monitor: Undetected Harm in a Solvable Model**|Sebastian Lee et.al.|[2612.35770](http://arxiv.org/abs/2612.35770)|null|
@@ -2426,17 +2434,19 @@
 |**2008-06-27**|**Predicting the Yields of Photometric Surveys for Transiting Extrasolar Planets**|Thomas G. Beatty et.al.|[0804.1150](http://arxiv.org/abs/0804.1150)|null|
 |**2007-12-10**|**A Catalog of Bright Star Clusters in the Interacting Galaxy M51**|Narae Hwang et.al.|[0712.1420](http://arxiv.org/abs/0712.1420)|null|
 
-<p align=right>(<a href=#updated-on-20261228>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261229>back to top</a>)</p>
 
 ## LLM Safety Alignment
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-28**|**Do Language Models Reassess Safety When the Task Changes?**|Jincheng Ying et.al.|[2612.44404](http://arxiv.org/abs/2612.44404)|null|
+|**2026-12-27**|**AraGuard: Culturally-Aware Arabic Safety Alignment Dataset and Guard Model**|Harethah Abu Shairah et.al.|[2612.43401](http://arxiv.org/abs/2612.43401)|null|
 |**2026-12-24**|**Are Images Necessary for Visual Safety Alignment?**|Langqi Yang et.al.|[2612.40825](http://arxiv.org/abs/2612.40825)|null|
-|**2026-12-24**|**QSPrompt: Quotient-Spectral Soft Prompt for Jailbreak Defense in Vision-Language Models**|Ziyang Dou et.al.|[2612.40649](http://arxiv.org/abs/2612.40649)|null|
+|**2026-12-28**|**QSPrompt: Quotient-Spectral Soft Prompt for Jailbreak Defense in Vision-Language Models**|Ziyang Dou et.al.|[2612.40649](http://arxiv.org/abs/2612.40649)|null|
 |**2026-12-24**|**Let Agents Fix It: Autonomous Safety Repair for Fine-Tuned LLMs**|Xiangtao Meng et.al.|[2612.40244](http://arxiv.org/abs/2612.40244)|null|
 |**2026-12-23**|**A Policy-Driven Automated Red-Teaming Framework for Large Language Models**|Goran Piskachev et.al.|[2612.39937](http://arxiv.org/abs/2612.39937)|null|
-|**2026-12-23**|**Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence**|Venus Team et.al.|[2612.39625](http://arxiv.org/abs/2612.39625)|null|
+|**2026-12-23**|**Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence**| Venus Team et.al.|[2612.39625](http://arxiv.org/abs/2612.39625)|null|
 |**2026-12-23**|**Pruning Awakens the Jailbreak: Training-Free Pruning-Activated Backdoors in Safety-Aligned Language Models**|Ziyad Fahoum et.al.|[2612.38785](http://arxiv.org/abs/2612.38785)|null|
 |**2026-12-23**|**Self-Distillation for Multi-Objective Alignment**|Yisheng Zhong et.al.|[2612.38087](http://arxiv.org/abs/2612.38087)|null|
 |**2026-12-21**|**When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space**|Baiyang Dai et.al.|[2612.35476](http://arxiv.org/abs/2612.35476)|null|
@@ -2466,7 +2476,7 @@
 |**2026-12-15**|**Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale**|Durga Sankari S. et.al.|[2612.19228](http://arxiv.org/abs/2612.19228)|null|
 |**2026-12-14**|**Refusal Beyond Training Depth: Representation-Behavior Dissociation in Looped Language Models**|Mohan Wang et.al.|[2612.18672](http://arxiv.org/abs/2612.18672)|null|
 |**2026-12-11**|**Who Punishes LLM Alignment? User Characteristics and the Evaluation of Ethical Response Refusals**|Stefan Pasch et.al.|[2612.18514](http://arxiv.org/abs/2612.18514)|null|
-|**2026-12-10**|**Membrane Intelligence|Heart QC and DIWER: Architecture Level Hallucination Control Through Deterministic Governance, Evidence Reasoning, and Auditable Large Language Models**|Cristian Rodriguez Albagli et.al.|[2612.17197](http://arxiv.org/abs/2612.17197)|
+|**2026-12-10**|**Membrane Intelligence | Heart QC and DIWER: Architecture Level Hallucination Control Through Deterministic Governance, Evidence Reasoning, and Auditable Large Language Models**|Cristian Rodriguez Albagli et.al.|[2612.17197](http://arxiv.org/abs/2612.17197)|null|
 |**2026-12-09**|**SafeGuide: From Refusal to Positive Guidance, A Large-Scale Bilingual Dataset for LLM Safety Alignment**|Qingyuan Zhong et.al.|[2612.15066](http://arxiv.org/abs/2612.15066)|null|
 |**2026-12-09**|**GeoHyper: A Geometry-Constrained Hypernetwork for Context-Conditioned LoRA Generation in Multimodal Jailbreak Defense**|Xi Wang et.al.|[2612.14611](http://arxiv.org/abs/2612.14611)|null|
 |**2026-12-08**|**Safety Alignment for Reasoning Models via Segment-aware Reinforcement Learning with On-Policy Self-Reflective Distillation**|Yichen Sun et.al.|[2612.12990](http://arxiv.org/abs/2612.12990)|null|
@@ -3784,12 +3794,24 @@
 |**2025-03-10**|**Graphormer-Guided Task Planning: Beyond Static Rules with LLM Safety Perception**|Wanjing Huang et.al.|[2503.06866](http://arxiv.org/abs/2503.06866)|null|
 |**2026-05-08**|**RedDiffuser: Auditing Multimodal Safety Failures in Vision-Language Models via Reinforced Diffusion**|Ruofan Wang et.al.|[2503.06223](http://arxiv.org/abs/2503.06223)|null|
 
-<p align=right>(<a href=#updated-on-20261228>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261229>back to top</a>)</p>
 
 ## Prompt Injection (OWASP LLM01)
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-28**|**Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models**|Travis Lelle et.al.|[2612.45073](http://arxiv.org/abs/2612.45073)|null|
+|**2026-12-28**|**Forged Proprioception: Measurement-Forgery Prompt Injection in Vision-Language-Action Policies**|Itamar Eliakim et.al.|[2612.44514](http://arxiv.org/abs/2612.44514)|null|
+|**2026-12-28**|**Agentic AI in System-on-Chip Design and Verification: A Survey**|Muhammed Kawser Ahmed et.al.|[2612.44367](http://arxiv.org/abs/2612.44367)|null|
+|**2026-12-27**|**CalIF: Semantic Steering for Prompt Injection Security with Probabilistic Guarantees**|Zedian Shao et.al.|[2612.43636](http://arxiv.org/abs/2612.43636)|null|
+|**2026-12-27**|**The Cost of Per-Group Thresholds for Prompt-Injection Detectors When the Attacker Chooses the Group**|Yusuf Khalid Shire et.al.|[2612.43617](http://arxiv.org/abs/2612.43617)|null|
+|**2026-12-27**|**Ignore Previous Scores: Measurement Error in Prompt-Injection and Jailbreak Evaluations of LLMs**|Mahyar Mahmoudi et.al.|[2612.43355](http://arxiv.org/abs/2612.43355)|null|
+|**2026-12-26**|**Who Guards the Guardrail? Stress-Testing Step-Level Agent Monitors against Prompt Injection**|Michael Eniolade et.al.|[2612.43005](http://arxiv.org/abs/2612.43005)|null|
+|**2026-12-26**|**SGuard: A Semantic Firewall for LLM Agents at the Network Gateway**|Cheng Li et.al.|[2612.42606](http://arxiv.org/abs/2612.42606)|null|
+|**2026-12-25**|**Atomic Bilateral Flow Contracts and Offline-Attenuatable Capabilities for Cross-Domain Agent Workflows**|Ting Liu et.al.|[2612.41825](http://arxiv.org/abs/2612.41825)|null|
+|**2026-12-25**|**Pathology-Oriented Unified Parameter-Efficient Fine-Tuning for Cataract Classification**|Zunjie Xiao et.al.|[2612.41752](http://arxiv.org/abs/2612.41752)|null|
+|**2026-12-25**|**Did My Injection Work? The Execution-Feedback Gap in Black-Box Indirect Prompt Injection**|Zhengqing Liu et.al.|[2612.41719](http://arxiv.org/abs/2612.41719)|null|
+|**2026-12-24**|**Say More (or Less): Balancing Utility and Security in Dual LLM Prompt Injection Defenses**|Noah Pursell et.al.|[2612.41462](http://arxiv.org/abs/2612.41462)|null|
 |**2026-12-24**|**ForeGuard: Task-Grounded Predictive Multimodal Safety for Embodied Agents**|Bohao Liao et.al.|[2612.41074](http://arxiv.org/abs/2612.41074)|null|
 |**2026-12-24**|**Security of Mobile AI Agents: Threat Models, Attack Scenarios, and Defense-in-Depth**|Li Shi et.al.|[2612.40648](http://arxiv.org/abs/2612.40648)|null|
 |**2026-12-24**|**TriageGuard: Evidence-Cited Memory Forensics and Cryptographic Malware Triage with an Injection-Resistant LLM Report**|Sagnik Basu et.al.|[2612.40402](http://arxiv.org/abs/2612.40402)|null|
@@ -5069,12 +5091,13 @@
 |**2022-07-15**|**Prompt Injection: Parameterization of Fixed Inputs**|Eunbi Choi et.al.|[2206.11349](http://arxiv.org/abs/2206.11349)|null|
 |**2017-09-29**|**Hydrogen-rich supernovae beyond the neutrino-driven core-collapse paradigm**|G. Terreran et.al.|[1709.10475](http://arxiv.org/abs/1709.10475)|null|
 
-<p align=right>(<a href=#updated-on-20261228>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261229>back to top</a>)</p>
 
 ## Sensitive Information Disclosure (OWASP LLM02)
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-24**|**Shared DP Noise Inflates Shadow-Model Privacy Audits of Differentially Private LLM Adaptations**|Mohammad Shahab Uddin et.al.|[2612.41523](http://arxiv.org/abs/2612.41523)|null|
 |**2026-12-24**|**With Secret Steps, Thou Walkest: Privacy-Aware Continual Gait Recognition with Task-Specific Modulation and Wavelet Replay**|Mattia Tamiazzo et.al.|[2612.39364](http://arxiv.org/abs/2612.39364)|null|
 |**2026-12-22**|**Mode-Avoiding Unlearning via Negative-Order Rényi Divergence**|Efstratios Zaradoukas et.al.|[2612.37178](http://arxiv.org/abs/2612.37178)|null|
 |**2026-12-19**|**Continuous-Time Unlearning**|Guangsheng Yu et.al.|[2612.32662](http://arxiv.org/abs/2612.32662)|null|
@@ -5106,7 +5129,7 @@
 |**2026-10-26**|**Characterizing Privacy Leakage in Spiking Neural Networks: A Systematic Analysis of Temporal Dynamics, Stochasticity, Neuronal Dynamics and Learning Mechanisms**|Ayana Moshruba et.al.|[2610.36243](http://arxiv.org/abs/2610.36243)|null|
 |**2026-10-22**|**OP-Print: Tracing Membership Imprints in On-Policy Self-Distillation**|Qi Li et.al.|[2610.31616](http://arxiv.org/abs/2610.31616)|null|
 |**2026-12-01**|**Shift-aware score transport for privacy auditing without retraining**|Yaohong Yang et.al.|[2610.31549](http://arxiv.org/abs/2610.31549)|null|
-|**2026-10-21**|**Membership Inference Attack on Private Evolution**|Daniil Filienko et.al.|[2610.30514](http://arxiv.org/abs/2610.30514)|null|
+|**2026-12-26**|**Membership Inference Attack on Private Evolution**|Daniil Filienko et.al.|[2610.30514](http://arxiv.org/abs/2610.30514)|null|
 |**2026-10-21**|**Automated screening of privacy risks in medical AI**|Konstantinos Vrettos et.al.|[2610.30229](http://arxiv.org/abs/2610.30229)|null|
 |**2026-10-19**|**Reliable Estimation of Differential Privacy under Selection Bias**|Valentin Dorseuil et.al.|[2610.27021](http://arxiv.org/abs/2610.27021)|null|
 |**2026-10-13**|**SoK: Rethinking Membership Inference in Tabular Machine Learning**|Cristina Pêra et.al.|[2610.18486](http://arxiv.org/abs/2610.18486)|null|
@@ -5963,7 +5986,7 @@
 |**2018-08-21**|**LOGAN: Membership Inference Attacks Against Generative Models**|Jamie Hayes et.al.|[1705.07663](http://arxiv.org/abs/1705.07663)|null|
 |**2017-03-31**|**Membership Inference Attacks against Machine Learning Models**|Reza Shokri et.al.|[1610.05820](http://arxiv.org/abs/1610.05820)|null|
 
-<p align=right>(<a href=#updated-on-20261228>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261229>back to top</a>)</p>
 
 ## Supply Chain (OWASP LLM03)
 
@@ -5972,7 +5995,7 @@
 |**2025-07-24**|**Understanding the Supply Chain and Risks of Large Language Model Applications**|Yujie Ma et.al.|[2507.18105](http://arxiv.org/abs/2507.18105)|null|
 |**2026-12-02**|**Robot Collapse: Supply Chain Backdoor Attacks Against VLM-based Robotic Manipulation**|Xianlong Wang et.al.|[2411.11683](http://arxiv.org/abs/2411.11683)|null|
 
-<p align=right>(<a href=#updated-on-20261228>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261229>back to top</a>)</p>
 
 ## Excessive Agency and Agentic Security (OWASP LLM06)
 
@@ -6024,7 +6047,7 @@
 |**2025-07-05**|**We Urgently Need Privilege Management in MCP: A Measurement of API Usage in MCP Ecosystems**|Zhihao Li et.al.|[2507.06250](http://arxiv.org/abs/2507.06250)|null|
 |**2025-09-14**|**Beyond the Protocol: Unveiling Attack Vectors in the Model Context Protocol (MCP) Ecosystem**|Hao Song et.al.|[2506.02040](http://arxiv.org/abs/2506.02040)|null|
 
-<p align=right>(<a href=#updated-on-20261228>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261229>back to top</a>)</p>
 
 ## System Prompt Leakage (OWASP LLM07)
 
@@ -6049,7 +6072,7 @@
 |**2025-08-08**|**LeakAgent: RL-based Red-teaming Agent for LLM Privacy Leakage**|Yuzhou Nie et.al.|[2412.05734](http://arxiv.org/abs/2412.05734)|null|
 |**2024-01-20**|**Jailbreaking GPT-4V via Self-Adversarial Attacks with System Prompts**|Yuanwei Wu et.al.|[2311.09127](http://arxiv.org/abs/2311.09127)|null|
 
-<p align=right>(<a href=#updated-on-20261228>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261229>back to top</a>)</p>
 
 ## Vector and Embedding Weaknesses / RAG Security (OWASP LLM08)
 
@@ -6108,7 +6131,7 @@
 |**2018-03-26**|**Rogue Signs: Deceiving Traffic Sign Recognition with Malicious Ads and Logos**|Chawin Sitawarin et.al.|[1801.02780](http://arxiv.org/abs/1801.02780)|null|
 |**2017-04-11**|**A Robust Blind Watermarking Using Convolutional Neural Network**|Seung-Min Mun et.al.|[1704.03248](http://arxiv.org/abs/1704.03248)|null|
 
-<p align=right>(<a href=#updated-on-20261228>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261229>back to top</a>)</p>
 
 ## Unbounded Consumption (OWASP LLM10)
 
@@ -6116,7 +6139,7 @@
 |---|---|---|---|---|
 |**2025-05-26**|**Crabs: Consuming Resource via Auto-generation for LLM-DoS Attack under Black-box Settings**|Yuanhe Zhang et.al.|[2412.13879](http://arxiv.org/abs/2412.13879)|null|
 
-<p align=right>(<a href=#updated-on-20261228>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261229>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/Vincentqyw/cv-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/Vincentqyw/cv-arxiv-daily/graphs/contributors
