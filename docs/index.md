@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.12.29
+## Updated on 2026.12.30
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## Jailbreak Attacks
@@ -1389,7 +1389,7 @@ layout: default
 |**2026-12-22**|**PurpAgent: Integrating Security Reasoning into Coding Agents**|Yifeng Ding et.al.|[2612.37651](http://arxiv.org/abs/2612.37651)|null|
 |**2026-12-22**|**CK-Red: Red-Teaming Voice Agents with Spoken Multi-Turn Attacks**|Raaghav Raaj et.al.|[2612.36128](http://arxiv.org/abs/2612.36128)|null|
 |**2026-12-21**|**When Safety Training Blinds the Monitor: Undetected Harm in a Solvable Model**|Sebastian Lee et.al.|[2612.35770](http://arxiv.org/abs/2612.35770)|null|
-|**2026-12-21**|**Three-Arm Evaluation of the CliniAtlas Agentic Harness on the Full 525-Case HealthBench Professional Benchmark**|Josip Vrdoljak et.al.|[2612.35713](http://arxiv.org/abs/2612.35713)|null|
+|**2026-12-28**|**Three-Arm Evaluation of the CliniAtlas Agentic Harness on the Full 525-Case HealthBench Professional Benchmark**|Josip Vrdoljak et.al.|[2612.35713](http://arxiv.org/abs/2612.35713)|null|
 |**2026-12-21**|**Embodied Agents of Chaos: Characterizing Interaction Vulnerabilities in Foundation-Model-Driven Robots through Situated Red Teaming**|Tuğçe Nur Pekçetin et.al.|[2612.35217](http://arxiv.org/abs/2612.35217)|null|
 |**2026-12-21**|**A neuromorphic attrition model incorporating nonvolatile memory and quantum effects for autonomous-adaptive forecasting in large-scale networked environments**|Osama M. Nayfeh et.al.|[2612.35083](http://arxiv.org/abs/2612.35083)|null|
 |**2026-12-20**|**BRACE: Blue/Red Agentic Confidentiality-Enforcing EDA Flow**|Kathryn Adiletta et.al.|[2612.33582](http://arxiv.org/abs/2612.33582)|null|
@@ -2424,6 +2424,9 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-29**|**Democratizing AI Safety Training: A Framework for Federated Inference Guardrail Deployed on Language Models**|Akshit Srivastava et.al.|[2612.47121](http://arxiv.org/abs/2612.47121)|null|
+|**2026-12-29**|**Safe in Words, Not in Deeds: Measuring the Stated-to-Enacted Safety Gap in Agentic Systems**|Jingxian Shuai et.al.|[2612.46899](http://arxiv.org/abs/2612.46899)|null|
+|**2026-12-29**|**Why Do LLM Guardrails Overturn Correct Decisions? Diagnosing and Repairing Late-Layer Errors**|Lijia Lv et.al.|[2612.45942](http://arxiv.org/abs/2612.45942)|null|
 |**2026-12-28**|**Do Language Models Reassess Safety When the Task Changes?**|Jincheng Ying et.al.|[2612.44404](http://arxiv.org/abs/2612.44404)|null|
 |**2026-12-27**|**AraGuard: Culturally-Aware Arabic Safety Alignment Dataset and Guard Model**|Harethah Abu Shairah et.al.|[2612.43401](http://arxiv.org/abs/2612.43401)|null|
 |**2026-12-24**|**Are Images Necessary for Visual Safety Alignment?**|Langqi Yang et.al.|[2612.40825](http://arxiv.org/abs/2612.40825)|null|
@@ -3782,6 +3785,9 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-29**|**ExecSafe: Benchmarking and Verifying Code Interpreter Agent Safety Beyond Harmless Outcomes**|Zhiyu Shen et.al.|[2612.46545](http://arxiv.org/abs/2612.46545)|null|
+|**2026-12-29**|**Delete-to-Deceive: Weaponizing Prompt Injection Sanitizers in LLM Agents**|Weixian Deng et.al.|[2612.46389](http://arxiv.org/abs/2612.46389)|null|
+|**2026-12-29**|**CanaryIPI: Turning Model Susceptibility into a Defense against Visual Indirect Prompt Injection**|Weikai Lu et.al.|[2612.46006](http://arxiv.org/abs/2612.46006)|null|
 |**2026-12-28**|**Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models**|Travis Lelle et.al.|[2612.45073](http://arxiv.org/abs/2612.45073)|null|
 |**2026-12-28**|**Forged Proprioception: Measurement-Forgery Prompt Injection in Vision-Language-Action Policies**|Itamar Eliakim et.al.|[2612.44514](http://arxiv.org/abs/2612.44514)|null|
 |**2026-12-28**|**Agentic AI in System-on-Chip Design and Verification: A Survey**|Muhammed Kawser Ahmed et.al.|[2612.44367](http://arxiv.org/abs/2612.44367)|null|
@@ -5077,6 +5083,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-29**|**TACTdiff: Type-Aware Conditional Temporal Diffusion for Synthetic Clinical Data**|Nazia Nafis et.al.|[2612.46607](http://arxiv.org/abs/2612.46607)|null|
 |**2026-12-24**|**Shared DP Noise Inflates Shadow-Model Privacy Audits of Differentially Private LLM Adaptations**|Mohammad Shahab Uddin et.al.|[2612.41523](http://arxiv.org/abs/2612.41523)|null|
 |**2026-12-24**|**With Secret Steps, Thou Walkest: Privacy-Aware Continual Gait Recognition with Task-Specific Modulation and Wavelet Replay**|Mattia Tamiazzo et.al.|[2612.39364](http://arxiv.org/abs/2612.39364)|null|
 |**2026-12-22**|**Mode-Avoiding Unlearning via Negative-Order Rényi Divergence**|Efstratios Zaradoukas et.al.|[2612.37178](http://arxiv.org/abs/2612.37178)|null|
