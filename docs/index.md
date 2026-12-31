@@ -2,13 +2,15 @@
 layout: default
 ---
 
-## Updated on 2026.12.30
+## Updated on 2026.12.31
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## Jailbreak Attacks
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-30**|**Contrastive Strategy Geometry,Soft-Prompt Conditioning, and Fail-Closed Routing for Multilingual Jailbreak Defense**|Arka Dutta et.al.|[2612.48416](http://arxiv.org/abs/2612.48416)|null|
+|**2026-12-30**|**ChoiceBreak: Jailbreaking Decision Models into Writing Harmful Content**|Woohyuk Choi et.al.|[2612.47668](http://arxiv.org/abs/2612.47668)|null|
 |**2026-12-28**|**Do Language Models Reassess Safety When the Task Changes?**|Jincheng Ying et.al.|[2612.44404](http://arxiv.org/abs/2612.44404)|null|
 |**2026-12-27**|**Evolutionary Red Teaming of Open-Weight Chat Models: Effects of the Judge, Query Budget, Prompt Format and Repeated Sampling**|Kamrul Hasan et.al.|[2612.44038](http://arxiv.org/abs/2612.44038)|null|
 |**2026-12-27**|**Ignore Previous Scores: Measurement Error in Prompt-Injection and Jailbreak Evaluations of LLMs**|Mahyar Mahmoudi et.al.|[2612.43355](http://arxiv.org/abs/2612.43355)|null|
@@ -1377,6 +1379,7 @@ layout: default
 |**2002-05-07**|**The power spectrum of galaxies in the 2dF 100k redshift survey**|Max Tegmark et.al.|[astro-ph/0111575](http://arxiv.org/abs/astro-ph/0111575)|null|
 |**2001-05-21**|**Reconciliation of the Surface Brightness Fluctuations and Type Ia Supernovae Distance Scales**|Edward A. Ajhar et.al.|[astro-ph/0105366](http://arxiv.org/abs/astro-ph/0105366)|null|
 |**2002-02-27**|**Is cosmology consistent?**|Xiaomin Wang et.al.|[astro-ph/0105091](http://arxiv.org/abs/astro-ph/0105091)|null|
+|**2026-12-30**|**Red-Teaming Reasoning Monitors by Compressing Hidden Scratchpads**|Matan Shtepel et.al.|[2612.47859](http://arxiv.org/abs/2612.47859)|null|
 |**2026-12-28**|**EvilBench:Benchmarking Autonomous Red-Team Agents on Real-World Business Consequences**|Xinping Lei et.al.|[2612.45258](http://arxiv.org/abs/2612.45258)|null|
 |**2026-12-28**|**Gibberish Detector: High-Accuracy Text Classification Model**|Madhur Jindal et.al.|[2612.44778](http://arxiv.org/abs/2612.44778)|null|
 |**2026-12-28**|**Polyphony: Recursive Self-Improvement for Agent Red-Teaming**|Tengyun Ma et.al.|[2612.44660](http://arxiv.org/abs/2612.44660)|null|
@@ -1385,7 +1388,7 @@ layout: default
 |**2026-12-24**|**Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses**|Muchan Deng et.al.|[2612.41397](http://arxiv.org/abs/2612.41397)|null|
 |**2026-12-24**|**Improving Attacks on Agents with Adversarial Decision Support**|Roman Belaire et.al.|[2612.40277](http://arxiv.org/abs/2612.40277)|null|
 |**2026-12-23**|**A Policy-Driven Automated Red-Teaming Framework for Large Language Models**|Goran Piskachev et.al.|[2612.39937](http://arxiv.org/abs/2612.39937)|null|
-|**2026-12-27**|**HawthorneBench: A Multi-Agent Adversarial Benchmark for Measuring the Hawthorne Effect in LLMs**|Snehasis Mukhopadhyay et.al.|[2612.38990](http://arxiv.org/abs/2612.38990)|null|
+|**2026-12-30**|**HawthorneBench: A Multi-Agent Adversarial Benchmark for Measuring the Hawthorne Effect in LLMs**|Snehasis Mukhopadhyay et.al.|[2612.38990](http://arxiv.org/abs/2612.38990)|null|
 |**2026-12-22**|**PurpAgent: Integrating Security Reasoning into Coding Agents**|Yifeng Ding et.al.|[2612.37651](http://arxiv.org/abs/2612.37651)|null|
 |**2026-12-22**|**CK-Red: Red-Teaming Voice Agents with Spoken Multi-Turn Attacks**|Raaghav Raaj et.al.|[2612.36128](http://arxiv.org/abs/2612.36128)|null|
 |**2026-12-21**|**When Safety Training Blinds the Monitor: Undetected Harm in a Solvable Model**|Sebastian Lee et.al.|[2612.35770](http://arxiv.org/abs/2612.35770)|null|
@@ -2424,6 +2427,8 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-30**|**SinhalaSafe: A Human-Verified Benchmark of Language Model Safety in Formal and Romanized Sinhala**|K. M. S. S. Kumarasingha et.al.|[2612.48917](http://arxiv.org/abs/2612.48917)|null|
+|**2026-12-30**|**What Goes Unsaid Before RL Remains Unsaid After RL: Verbalization Priors Drive Chain-of-Thought Omissions**|Yoav Gur-Arieh et.al.|[2612.48528](http://arxiv.org/abs/2612.48528)|null|
 |**2026-12-29**|**Democratizing AI Safety Training: A Framework for Federated Inference Guardrail Deployed on Language Models**|Akshit Srivastava et.al.|[2612.47121](http://arxiv.org/abs/2612.47121)|null|
 |**2026-12-29**|**Safe in Words, Not in Deeds: Measuring the Stated-to-Enacted Safety Gap in Agentic Systems**|Jingxian Shuai et.al.|[2612.46899](http://arxiv.org/abs/2612.46899)|null|
 |**2026-12-29**|**Why Do LLM Guardrails Overturn Correct Decisions? Diagnosing and Repairing Late-Layer Errors**|Lijia Lv et.al.|[2612.45942](http://arxiv.org/abs/2612.45942)|null|
@@ -3785,6 +3790,9 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-30**|**Placement, Not Variance: Redefining the Axis of Security for Multi-Agent AI Systems**|Zakaria Elghazzali et.al.|[2612.47747](http://arxiv.org/abs/2612.47747)|null|
+|**2026-12-30**|**SAGA: Self-Improving Agents with Guarantees under Adversarial Validation**|Jihun Hamm et.al.|[2612.47508](http://arxiv.org/abs/2612.47508)|null|
+|**2026-12-29**|**SLMesh Guard: A Small-Model Security Gateway for AI Agents, With a Study of Prompt-Injection Detection on Tool Calls**|Vivek Kumar Singh et.al.|[2612.47444](http://arxiv.org/abs/2612.47444)|null|
 |**2026-12-29**|**ExecSafe: Benchmarking and Verifying Code Interpreter Agent Safety Beyond Harmless Outcomes**|Zhiyu Shen et.al.|[2612.46545](http://arxiv.org/abs/2612.46545)|null|
 |**2026-12-29**|**Delete-to-Deceive: Weaponizing Prompt Injection Sanitizers in LLM Agents**|Weixian Deng et.al.|[2612.46389](http://arxiv.org/abs/2612.46389)|null|
 |**2026-12-29**|**CanaryIPI: Turning Model Susceptibility into a Defense against Visual Indirect Prompt Injection**|Weikai Lu et.al.|[2612.46006](http://arxiv.org/abs/2612.46006)|null|
@@ -5083,6 +5091,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-30**|**SAGE: Schema-Aware Generation of Differentially Private Synthetic Tabular Data with Small Language Models**|Antonio Pelusi et.al.|[2612.48084](http://arxiv.org/abs/2612.48084)|null|
 |**2026-12-29**|**TACTdiff: Type-Aware Conditional Temporal Diffusion for Synthetic Clinical Data**|Nazia Nafis et.al.|[2612.46607](http://arxiv.org/abs/2612.46607)|null|
 |**2026-12-24**|**Shared DP Noise Inflates Shadow-Model Privacy Audits of Differentially Private LLM Adaptations**|Mohammad Shahab Uddin et.al.|[2612.41523](http://arxiv.org/abs/2612.41523)|null|
 |**2026-12-24**|**With Secret Steps, Thou Walkest: Privacy-Aware Continual Gait Recognition with Task-Specific Modulation and Wavelet Replay**|Mattia Tamiazzo et.al.|[2612.39364](http://arxiv.org/abs/2612.39364)|null|
