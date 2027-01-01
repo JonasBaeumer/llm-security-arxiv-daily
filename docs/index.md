@@ -2,13 +2,15 @@
 layout: default
 ---
 
-## Updated on 2026.12.31
+## Updated on 2027.01.01
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## Jailbreak Attacks
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-31**|**Activation Probe-Guided Soft-Tokens for CBRNE Safety and Scientific Utility**|Shaona Ghosh et.al.|[2612.49577](http://arxiv.org/abs/2612.49577)|null|
+|**2026-12-30**|**Failed Jailbreaks Can Still Break Your LLM**|Chengzhi Martin Hu et.al.|[2612.49454](http://arxiv.org/abs/2612.49454)|null|
 |**2026-12-30**|**Contrastive Strategy Geometry,Soft-Prompt Conditioning, and Fail-Closed Routing for Multilingual Jailbreak Defense**|Arka Dutta et.al.|[2612.48416](http://arxiv.org/abs/2612.48416)|null|
 |**2026-12-30**|**ChoiceBreak: Jailbreaking Decision Models into Writing Harmful Content**|Woohyuk Choi et.al.|[2612.47668](http://arxiv.org/abs/2612.47668)|null|
 |**2026-12-28**|**Do Language Models Reassess Safety When the Task Changes?**|Jincheng Ying et.al.|[2612.44404](http://arxiv.org/abs/2612.44404)|null|
@@ -2427,6 +2429,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-31**|**CulturalScenes: Do Image Generators Respect Local Cultural Norms?**|Omar Abdelnasser et.al.|[2612.50873](http://arxiv.org/abs/2612.50873)|null|
 |**2026-12-30**|**SinhalaSafe: A Human-Verified Benchmark of Language Model Safety in Formal and Romanized Sinhala**|K. M. S. S. Kumarasingha et.al.|[2612.48917](http://arxiv.org/abs/2612.48917)|null|
 |**2026-12-30**|**What Goes Unsaid Before RL Remains Unsaid After RL: Verbalization Priors Drive Chain-of-Thought Omissions**|Yoav Gur-Arieh et.al.|[2612.48528](http://arxiv.org/abs/2612.48528)|null|
 |**2026-12-29**|**Democratizing AI Safety Training: A Framework for Federated Inference Guardrail Deployed on Language Models**|Akshit Srivastava et.al.|[2612.47121](http://arxiv.org/abs/2612.47121)|null|
@@ -3790,6 +3793,8 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-30**|**Volent: A Sealed, Attestable VM Image for LLM Agents with a Single Audited Egress Gate and a Side-Effect Journal**|Bhavin Patel et.al.|[2612.50533](http://arxiv.org/abs/2612.50533)|null|
+|**2026-12-30**|**Failed Jailbreaks Can Still Break Your LLM**|Chengzhi Martin Hu et.al.|[2612.49454](http://arxiv.org/abs/2612.49454)|null|
 |**2026-12-30**|**Placement, Not Variance: Redefining the Axis of Security for Multi-Agent AI Systems**|Zakaria Elghazzali et.al.|[2612.47747](http://arxiv.org/abs/2612.47747)|null|
 |**2026-12-30**|**SAGA: Self-Improving Agents with Guarantees under Adversarial Validation**|Jihun Hamm et.al.|[2612.47508](http://arxiv.org/abs/2612.47508)|null|
 |**2026-12-29**|**SLMesh Guard: A Small-Model Security Gateway for AI Agents, With a Study of Prompt-Injection Detection on Tool Calls**|Vivek Kumar Singh et.al.|[2612.47444](http://arxiv.org/abs/2612.47444)|null|
@@ -5091,6 +5096,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-31**|**RAGossip: Inferring Document Membership in RAG through Target Fact Recovery**|Zixuan Zhang et.al.|[2612.50902](http://arxiv.org/abs/2612.50902)|null|
 |**2026-12-30**|**SAGE: Schema-Aware Generation of Differentially Private Synthetic Tabular Data with Small Language Models**|Antonio Pelusi et.al.|[2612.48084](http://arxiv.org/abs/2612.48084)|null|
 |**2026-12-29**|**TACTdiff: Type-Aware Conditional Temporal Diffusion for Synthetic Clinical Data**|Nazia Nafis et.al.|[2612.46607](http://arxiv.org/abs/2612.46607)|null|
 |**2026-12-24**|**Shared DP Noise Inflates Shadow-Model Privacy Audits of Differentially Private LLM Adaptations**|Mohammad Shahab Uddin et.al.|[2612.41523](http://arxiv.org/abs/2612.41523)|null|
@@ -6066,6 +6072,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-31**|**Prefill-Only Inference-Cost Attacks and Defenses in Reasoning RAG via Conflict-Induced Hesitation**|Chengliang Liu et.al.|[2612.50090](http://arxiv.org/abs/2612.50090)|null|
 |**2026-12-12**|**Divide and Poison: Dispersed RAG Poisoning Evades Similarity-Based Defenses**|Joonhyung Park et.al.|[2612.19745](http://arxiv.org/abs/2612.19745)|null|
 |**2026-12-08**|**Poisoning Multimodal RAG Through Visual Content Alone: Attacks, Analysis, and Defenses**|Rujin Liang et.al.|[2612.12639](http://arxiv.org/abs/2612.12639)|null|
 |**2026-12-01**|**SPAR: Sparse-space Poisoning Attack on Retrieval-Augmented Generation Systems**|Qingyuan Zheng et.al.|[2612.00859](http://arxiv.org/abs/2612.00859)|null|
